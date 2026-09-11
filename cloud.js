@@ -9,27 +9,25 @@
     if(!cloud.configured){status('unconfigured');return}
     if(location.protocol==='file:'){status('local-file');return}
     status('restoring');
+    const restoreTimer=setTimeout(()=>{if(!cloud.ready){cloud.persistenceWarning='登入服務回應逾時。請確認網路後重新整理；本機學習紀錄仍會保留。';status('error')}},15000);
     try{
       const [app,A,F]=await Promise.all([
         import('https://www.gstatic.com/firebasejs/12.19.0/firebase-app.js'),
         import('https://www.gstatic.com/firebasejs/12.19.0/firebase-auth.js'),
         import('https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore.js')
       ]);
-      const firebase=app.initializeApp(window.FIREBASE_CONFIG);api={...A,...F};auth=A.getAuth(firebase);db=F.getFirestore(firebase);
-      // Restore the existing SDK session before migrating its persistence.
-      await auth.authStateReady();
-      let persistent=false;
-      for(const storage of [A.indexedDBLocalPersistence,A.browserLocalPersistence]){
-        try{await A.setPersistence(auth,storage);persistent=true;break}catch(error){/* Try the other durable browser store. */}
-      }
-      if(!persistent)cloud.persistenceWarning='這個瀏覽器無法保留登入狀態，關閉後可能需要重新登入。請使用一般瀏覽視窗，並允許網站儲存資料。';
+      const firebase=app.initializeApp(window.FIREBASE_CONFIG);api={...A,...F};
+      // Avoid Safari's background IndexedDB connection and eager OAuth iframe paths.
+      auth=A.initializeAuth(firebase,{persistence:A.browserLocalPersistence});db=F.getFirestore(firebase);
+      try{const probe='hibi-auth-storage-check';localStorage.setItem(probe,'1');localStorage.removeItem(probe)}catch(error){cloud.persistenceWarning='這個瀏覽器無法保留登入狀態，關閉後可能需要重新登入。請使用一般瀏覽視窗，並允許網站儲存資料。'}
       A.onAuthStateChanged(auth,user=>{
+        clearTimeout(restoreTimer);
         ++epoch;unsubscribe?.();clearTimeout(timer);clearTimeout(retryTimer);cloud.user=user;serverReady=false;
         callbacks.account(user);cloud.ready=true;
         if(!user){status('local');return}
         listen();
-      },()=>status('error'));
-    }catch(error){cloud.ready=false;status('error');callbacks.message(errorText(error))}
+      },error=>{clearTimeout(restoreTimer);status('error');callbacks.message(errorText(error))});
+    }catch(error){clearTimeout(restoreTimer);cloud.ready=false;status('error');callbacks.message(errorText(error))}
   };
   function listen(){
     unsubscribe?.();const current=epoch,uid=cloud.user?.uid;if(!uid)return;
@@ -70,7 +68,9 @@
     if(!cloud.configured){callbacks.message('Google 登入正在設定中，目前請先使用本機模式並匯出備份。');return}
     if(location.protocol==='file:'){callbacks.message('請開啟線上版，才能使用 Google 登入。');return}
     if(!cloud.ready){callbacks.message('登入服務尚未就緒，請確認網路後重新整理。');return}
-    try{const provider=new api.GoogleAuthProvider();provider.setCustomParameters({prompt:'select_account'});await api.signInWithPopup(auth,provider)}catch(error){callbacks.message(errorText(error))}
+    if(cloud.signingIn){callbacks.message('Google 登入視窗已開啟，請完成該視窗中的登入。');return}
+    cloud.signingIn=true;
+    try{const provider=new api.GoogleAuthProvider();await api.signInWithPopup(auth,provider,api.browserPopupRedirectResolver)}catch(error){callbacks.message(errorText(error))}finally{cloud.signingIn=false}
   };
   cloud.logout=async()=>{try{await api.signOut(auth)}catch(error){callbacks.message(errorText(error))}};
   cloud.retry=()=>{if(!cloud.user)return;if(!serverReady)listen();else cloud.changed()};
