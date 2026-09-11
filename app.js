@@ -1,12 +1,21 @@
-/* No network requests: vocabulary, scheduling and progress stay in this browser. */
+/* Local-first study with optional per-account Firebase progress synchronization. */
 'use strict';
-const words=window.VOCAB, byId=new Map(words.map(w=>[w.id,w])), KEY='hibi-kotoba-v1';
+const words=window.VOCAB, byId=new Map(words.map(w=>[w.id,w])), GUEST_KEY='hibi-kotoba-v1';
+let KEY=GUEST_KEY, accountUser=null;
 let state={version:1,progress:{},hideReading:true,session:null}, page='home', flipped=false, search='',level='all',statusFilter='all',libraryPage=0,storageOK=true;
 const app=document.querySelector('#app'), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function notice(s){document.querySelector('#notice').textContent=s;clearTimeout(notice.timer);notice.timer=setTimeout(()=>document.querySelector('#notice').textContent='',6500)}
 function validSession(s){return s===null||s&&Array.isArray(s.ids)&&s.ids.length>0&&s.ids.length<=20&&new Set(s.ids).size===s.ids.length&&s.ids.every(id=>byId.has(id))&&Number.isInteger(s.index)&&s.index>=0&&s.index<=s.ids.length&&Number.isInteger(s.remember)&&s.remember>=0&&Number.isInteger(s.forget)&&s.forget>=0&&s.remember+s.forget===s.index}
 try{const raw=localStorage.getItem(KEY);if(raw){const saved=JSON.parse(raw);if(saved.version!==1||typeof saved.hideReading!=='boolean'||!validSession(saved.session))throw Error();Leitner.validate(saved.progress,new Set(byId.keys()));state=saved}}catch(e){storageOK=false;notice('無法讀取儲存資料。暫以記憶體模式使用；原有資料不會被覆寫。')}
-function save(){if(!storageOK)return false;try{localStorage.setItem(KEY,JSON.stringify(state));return true}catch(e){storageOK=false;notice('瀏覽器無法儲存，請在離開前匯出進度備份。');return false}}
+function saveLocal(){if(!storageOK)return false;try{localStorage.setItem(KEY,JSON.stringify(state));return true}catch(e){storageOK=false;notice('瀏覽器無法儲存，請確認雲端已同步，或離開前匯出備份。');return false}}
+let lastProgressSignature='';
+function save(){const saved=saveLocal(),signature=SyncCore.signature(state.progress);if(signature!==lastProgressSignature){lastProgressSignature=signature;KotobaCloud.changed()}return saved}
+function validateProgress(progress){Leitner.validate(progress,new Set(byId.keys()));const out={};for(const [id,p] of Object.entries(progress)){out[id]={word_id:p.word_id,box:p.box,next_review_date:p.next_review_date,last_result:p.last_result,review_count:p.review_count,first_seen_date:p.first_seen_date};if(p.updated_at&&Number.isFinite(Date.parse(p.updated_at)))out[id].updated_at=p.updated_at}return out}
+function readState(key){const raw=localStorage.getItem(key);if(!raw)return {version:1,progress:{},hideReading:true,session:null};const saved=JSON.parse(raw);if(saved.version!==1||typeof saved.hideReading!=='boolean'||!validSession(saved.session))throw Error('備份格式不正確');saved.progress=validateProgress(saved.progress);return saved}
+function cloudLabel(){return ({local:'訪客模式 · 只存在本機',unconfigured:'雲端設定中 · 只存在本機','local-file':'本機檔案 · 登入請使用線上版',loading:'正在連接雲端…',pending:'已存本機 · 等待同步',syncing:'正在同步至雲端…',synced:'已同步至雲端',offline:'目前離線 · 等待連線同步',error:'尚未完成雲端同步 · 請重試'})[KotobaCloud.status]||'只存在本機'}
+function accountPanel(){return '<section class="panel account-panel"><div class="row"><h2>帳號與雲端保存</h2><span aria-hidden="true">☁</span></div><p class="sync-state" role="status">'+esc(cloudLabel())+'</p>'+(accountUser?'<p>已登入：'+esc(accountUser.email||accountUser.displayName||'Google 帳號')+'</p><p class="muted">換裝置後登入同一帳號，就能取回已同步的進度。學習進度自動同步；每組位置與讀音設定保留於各裝置。</p><div class="actions">'+button('立即同步','sync')+button('登出','logout')+'</div><p>'+button('合併這台裝置的訪客進度','merge-guest','full')+'</p>':'<p>使用 Google 登入，把學習進度保存到雲端，手機、電腦都能接著學。</p>'+button('使用 Google 帳號登入','login','google-login full')+'<p class="muted">'+(!KotobaCloud.configured?'登入功能正在完成設定，目前仍只儲存在本機。':'未登入仍可使用；首次登入後可選擇合併本機訪客進度。')+'</p>')+'</section>'}
+function updateCloudUI(){const banner=document.querySelector('#account-status');if(banner)banner.textContent=cloudLabel();const panel=document.querySelector('.account-panel');if(panel)panel.outerHTML=accountPanel()}
+
 function due(now=Date.now()){return words.filter(w=>state.progress[w.id]&&Date.parse(state.progress[w.id].next_review_date)<=now)}
 function learned(l){return words.filter(w=>(!l||w.level===l)&&state.progress[w.id]).length}
 function button(text,action,cls=''){return `<button class="${cls}" data-action="${action}">${text}</button>`}
@@ -24,21 +33,48 @@ if(page==='home'){
  const filtered=words.filter(w=>(statusFilter==='all'||statusFilter==='learned'&&!!state.progress[w.id]||statusFilter==='graduated'&&state.progress[w.id]?.box===6)&&(level==='all'||w.level===level)&&[w.word,w.reading,w.meaning].some(t=>t.toLowerCase().includes(search.toLowerCase()))),pages=Math.max(1,Math.ceil(filtered.length/30));libraryPage=Math.min(libraryPage,pages-1);
  html=`<div class="eyebrow">WORD COLLECTION</div><h1>${statusFilter==='learned'?'已學單字':statusFilter==='graduated'?'已畢業單字':'慢慢認識，每一個字。'}</h1><p class="muted">共 ${words.length.toLocaleString()} 字 · 繁體中文釋義</p><div class="library-filters" role="group" aria-label="學習狀態篩選">${[['all','全部單字'],['learned','已學單字'],['graduated','已畢業']].map(([value,label])=>`<button data-status="${value}" aria-pressed="${statusFilter===value}">${label}</button>`).join('')}</div><p class="muted">${statusFilter==='learned'?'包含所有已作答的單字與已畢業單字。':statusFilter==='graduated'?'目前達到 Box 6 的單字。':'可依學習狀態、等級與關鍵字篩選。'}</p><div class="search"><input id="search" aria-label="搜尋單字、讀音或釋義" placeholder="搜尋單字、讀音或釋義…" value="${esc(search)}"><select id="level" aria-label="等級篩選"><option value="all">所有等級</option><option ${level==='N5'?'selected':''}>N5</option><option ${level==='N4'?'selected':''}>N4</option></select></div><p class="muted">${filtered.length} 個搜尋結果</p><section class="panel">${filtered.slice(libraryPage*30,libraryPage*30+30).map(w=>`<div class="vocab-row"><div><strong lang="ja">${esc(w.word)}</strong><small lang="ja">${esc(w.reading)}</small></div><div>${esc(w.meaning)}</div><span class="badge">${w.level} · ${state.progress[w.id]?'Box '+state.progress[w.id].box:'未學'}</span></div>`).join('')||(search||level!=='all'?'<p>找不到符合的單字，試試其他關鍵字或等級。</p>':statusFilter==='graduated'?'<p>還沒有畢業單字。持續複習、累積到 Box 6 後，就會出現在這裡。</p>':statusFilter==='learned'?'<p>還沒有已學單字。完成第一張卡片的作答後，就會出現在這裡。</p>':'<p>目前沒有單字。</p>')}</section><div class="pagination"><button data-action="prev" ${libraryPage===0?'disabled':''}>上一頁</button><span>${libraryPage+1} / ${pages}</span><button data-action="next" ${libraryPage===pages-1?'disabled':''}>下一頁</button></div>`;
 }else{
- html=`<section class="settings"><div class="eyebrow">MAKE IT YOURS</div><h1>依照你的習慣學習。</h1><div class="panel"><h2>單字卡</h2><label><input type="checkbox" id="hide-reading" ${state.hideReading?'checked':''}>翻卡前隱藏讀音</label><p class="muted">發音使用瀏覽器內建日文語音；若沒有聲音，請確認裝置已安裝日文語音。無需 API 金鑰。</p></div><div class="panel"><h2>學習進度</h2><p>進度存在目前裝置的瀏覽器。更換瀏覽器或清除網站資料前，請先匯出備份。</p><div class="actions">${button('匯出備份','export')}${button('匯入備份','import')}</div><input id="import-file" type="file" accept="application/json,.json" hidden></div><div class="panel"><h2>複習方式</h2><p>到期字不分等級，最早到期優先。每組不足 20 字時，從 N5 分群隨機抽取新字，N5 全部學過後再從 N4 分群隨機抽取。最後一組可以少於 20 字。</p><p>記得：升一級，間隔為 2、4、7、14、30、60 天。Box 6 維持每 60 天複習。<br>不記得：回到 Box 0，1 分鐘後可在下一組遇見。</p><p class="muted">全字庫已翻為繁體中文；原始英文保留於資料檔 meaning_en 欄位。詞性與例句尚未提供，補齊後會自動顯示。來源：elzup/jlpt-word-list（原套件註明 MIT；資料源自 tanos.co.uk）。</p></div></section>`;
+ html=`<section class="settings"><div class="eyebrow">MAKE IT YOURS</div><h1>依照你的習慣學習。</h1>${accountPanel()}<div class="panel"><h2>第一次使用？</h2><p>用一分鐘認識複習方式、學習清單和進度保存。</p>${button('重新觀看新手導覽','tour')}</div><div class="panel"><h2>單字卡</h2><label><input type="checkbox" id="hide-reading" ${state.hideReading?'checked':''}>翻卡前隱藏讀音</label><p class="muted">發音使用瀏覽器內建日文語音；若沒有聲音，請確認裝置已安裝日文語音。無需 API 金鑰。</p></div><div class="panel"><h2>學習進度</h2><p>未登入時，進度只存在目前瀏覽器；登入後會自動同步至雲端。清除網站資料前，請確認帳號狀態為「已同步至雲端」，也可以額外匯出備份。</p><div class="actions">${button('匯出備份','export')}${button('匯入備份','import')}</div><input id="import-file" type="file" accept="application/json,.json" hidden></div><div class="panel"><h2>複習方式</h2><p>到期字不分等級，最早到期優先。每組不足 20 字時，從 N5 分群隨機抽取新字，N5 全部學過後再從 N4 分群隨機抽取。最後一組可以少於 20 字。</p><p>記得：升一級，間隔為 2、4、7、14、30、60 天。Box 6 維持每 60 天複習。<br>不記得：回到 Box 0，1 分鐘後可在下一組遇見。</p><p class="muted">全字庫已翻為繁體中文；原始英文保留於資料檔 meaning_en 欄位。詞性與例句尚未提供，補齊後會自動顯示。來源：elzup/jlpt-word-list（原套件註明 MIT；資料源自 tanos.co.uk）。</p></div></section>`;
 }
-app.innerHTML=(!storageOK?'<p class="warning" role="alert">進度目前無法儲存。離開前請到設定匯出備份。</p>':'')+html;
+app.innerHTML=(!storageOK?'<p class="warning" role="alert">進度目前無法儲存。離開前請到設定匯出備份。</p>':'')+html;updateCloudUI();
 }
 function start(fresh=false){if(fresh||!state.session||state.session.index===state.session.ids.length){const ids=Leitner.queue(words,state.progress);if(!ids.length){page='home';render();notice('目前沒有到期字或新字，稍後再來看看。');return}state.session={ids,index:0,remember:0,forget:0};save()}flipped=false;page='review';render()}
 function speak(text){if(!('speechSynthesis'in window)){notice('此瀏覽器不支援語音朗讀。');return}const u=new SpeechSynthesisUtterance(text);u.lang='ja-JP';u.rate=.85;const voice=speechSynthesis.getVoices().find(v=>v.lang.toLowerCase().startsWith('ja'));if(voice)u.voice=voice;u.onerror=()=>notice('無法朗讀，請確認裝置已安裝日文語音。');speechSynthesis.cancel();speechSynthesis.speak(u)}
 function openLibrary(filter='all'){statusFilter=filter;search='';level='all';libraryPage=0;page='library';render()}
-function act(a){if(a==='learned'||a==='graduated'){openLibrary(a)}else if(a==='home'){page='home';render()}else if(a==='start'||a==='more')start(a==='more');else if(a==='flip'){flipped=true;render()}else if(a==='remember'||a==='forget'){
- if(page!=='review'||!flipped)return;const s=state.session,id=s.ids[s.index];state.progress[id]=Leitner.answer(state.progress[id],id,a==='remember');s[a]++;s.index++;flipped=false;save();if(s.index===s.ids.length)page='done';render();
+function act(a){if(['login','logout','sync','merge-guest','tour'].includes(a)){accountAction(a);return}if(a==='learned'||a==='graduated'){openLibrary(a)}else if(a==='home'){page='home';render()}else if(a==='start'||a==='more')start(a==='more');else if(a==='flip'){flipped=true;render()}else if(a==='remember'||a==='forget'){
+ if(page!=='review'||!flipped)return;const s=state.session,id=s.ids[s.index];state.progress[id]={...Leitner.answer(state.progress[id],id,a==='remember'),updated_at:new Date().toISOString()};s[a]++;s.index++;flipped=false;save();if(s.index===s.ids.length)page='done';render();
 }else if(a==='speak'||a==='example'){const w=byId.get(state.session.ids[state.session.index]);speak(a==='speak'?w.reading:w.example_jp)}else if(a==='prev'||a==='next'){libraryPage+=a==='prev'?-1:1;render()}else if(a==='export'){
 const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),link=document.createElement('a');link.href=url;link.download=`kotoba-backup-${new Date().toISOString().slice(0,10)}.json`;link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
 }else if(a==='import')document.querySelector('#import-file').click()}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(b?.dataset.status){statusFilter=b.dataset.status;libraryPage=0;render()}else if(b?.dataset.view){if(b.dataset.view==='library')openLibrary();else{page=b.dataset.view;render()}} else if(b?.dataset.action)act(b.dataset.action);if(e.target.closest('.brand')){e.preventDefault();page='home';render()}});
 document.addEventListener('input',e=>{if(e.target.id==='search'){const pos=e.target.selectionStart;search=e.target.value;libraryPage=0;render();const input=document.querySelector('#search');input.focus();input.setSelectionRange(pos,pos)}});
-document.addEventListener('change',async e=>{if(e.target.id==='hide-reading'){state.hideReading=e.target.checked;save()}if(e.target.id==='level'){level=e.target.value;libraryPage=0;render()}if(e.target.id==='import-file'&&e.target.files[0]){try{const file=e.target.files[0];if(file.size>5e6)throw Error('檔案過大');const p=JSON.parse(await file.text());if(p.version!==1||typeof p.hideReading!=='boolean'||!validSession(p.session))throw Error('備份格式不正確');Leitner.validate(p.progress,new Set(byId.keys()));if(!confirm(`匯入 ${Object.keys(p.progress).length} 字進度？這會取代目前進度。`))return;state=p;storageOK=true;save();render();notice(storageOK?'已匯入並儲存進度。':'已匯入，但瀏覽器無法儲存；請保留備份。')}catch(err){notice('無法匯入：'+err.message)}}});
-document.addEventListener('keydown',e=>{if(page!=='review'||/INPUT|SELECT|TEXTAREA|BUTTON/.test(e.target.tagName)||e.repeat)return;if(e.code==='Space'&&!flipped){e.preventDefault();act('flip')}else if(flipped&&(e.key==='1'||e.key==='2'))act(e.key==='1'?'forget':'remember')});
+document.addEventListener('change',async e=>{if(e.target.id==='hide-reading'){state.hideReading=e.target.checked;save()}if(e.target.id==='level'){level=e.target.value;libraryPage=0;render()}if(e.target.id==='import-file'&&e.target.files[0]){try{const file=e.target.files[0];if(file.size>5e6)throw Error('檔案過大');const p=JSON.parse(await file.text());if(p.version!==1||typeof p.hideReading!=='boolean'||!validSession(p.session))throw Error('備份格式不正確');Leitner.validate(p.progress,new Set(byId.keys()));if(!confirm(`匯入 ${Object.keys(p.progress).length} 字進度？${accountUser?'會與帳號進度合併，保留較新的複習紀錄。':'這會取代目前訪客進度。'}`))return;if(accountUser)p.progress=SyncCore.mergeProgress(state.progress,validateProgress(p.progress));state=p;storageOK=true;save();render();notice(storageOK?'已匯入並儲存進度。':'已匯入，但瀏覽器無法儲存；請保留備份。')}catch(err){notice('無法匯入：'+err.message)}}});
+document.addEventListener('keydown',e=>{if(window.KotobaTour?.isOpen()||page!=='review'||/INPUT|SELECT|TEXTAREA|BUTTON/.test(e.target.tagName)||e.repeat)return;if(e.code==='Space'&&!flipped){e.preventDefault();act('flip')}else if(flipped&&(e.key==='1'||e.key==='2'))act(e.key==='1'?'forget':'remember')});
 setInterval(()=>{if(page==='home'||page==='done')render()},30000);
 render();
+
+function mergeGuest(){
+ if(!accountUser)return;let guest;try{guest=readState(GUEST_KEY)}catch{notice('訪客進度無法讀取，請改用備份檔匯入。');return}
+ const count=Object.keys(guest.progress).length;if(!count){notice('這台裝置目前沒有可合併的訪客進度。');return}
+ if(!confirm('將這台裝置的 '+count+' 字訪客進度合併至 '+(accountUser.email||'目前帳號')+'？會保留較新的複習紀錄。'))return;
+ state.progress=SyncCore.mergeProgress(state.progress,guest.progress);save();render();notice('已合併至本機帳號進度，請確認雲端同步狀態。')
+}
+function accountAction(action){
+ if(action==='tour'){KotobaTour.open();return}
+ if(action==='login'){KotobaCloud.login();return}
+ if(action==='sync'){KotobaCloud.retry();return}
+ if(action==='merge-guest'){mergeGuest();return}
+ if(action==='logout'){
+   if(KotobaCloud.status!=='synced'&&!confirm('仍有進度未確認同步到雲端。登出後會留在此瀏覽器的帳號快取，下次登入時重試。仍要登出嗎？'))return;
+   KotobaCloud.logout();
+ }
+}
+KotobaCloud.init({
+ message:notice,status:updateCloudUI,validate:validateProgress,progress:()=>state.progress,
+ account(user){
+   saveLocal();accountUser=user;KEY=user?GUEST_KEY+':user:'+user.uid:GUEST_KEY;storageOK=true;
+   try{state=readState(KEY)}catch{state={version:1,progress:{},hideReading:true,session:null};storageOK=false;notice('此帳號的本機快取無法讀取，將嘗試讀取雲端；原快取不會覆寫。')}
+   lastProgressSignature=SyncCore.signature(state.progress);page='home';flipped=false;render();
+   if(user)notice('已登入。若有原本的訪客進度，可到設定合併至帳號。');
+ },
+ merge(progress){state.progress=SyncCore.mergeProgress(state.progress,progress);lastProgressSignature=SyncCore.signature(state.progress);saveLocal();if(page!=='review')render()}
+});
