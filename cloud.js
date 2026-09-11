@@ -1,6 +1,6 @@
 /* Firebase loads only when configured. Local study remains available if it fails. */
 (function(){
-  const cloud=window.KotobaCloud={user:null,status:'local',ready:false,configured:!!window.FIREBASE_CONFIG};
+  const cloud=window.KotobaCloud={user:null,status:window.FIREBASE_CONFIG&&location.protocol!=='file:'?'restoring':'local',ready:false,configured:!!window.FIREBASE_CONFIG,persistenceWarning:''};
   let api,auth,db,callbacks,unsubscribe,timer,retryTimer,epoch=0,running=false,again=false,serverReady=false;
   const status=s=>{cloud.status=s;callbacks?.status()};
   function errorText(error){return ({'auth/popup-blocked':'請允許登入彈出視窗後再試一次。','auth/popup-closed-by-user':'已取消登入，可以繼續使用本機模式。','auth/unauthorized-domain':'此網站尚未加入登入服務的允許網域。','auth/operation-not-allowed':'Google 登入尚未在雲端專案啟用。','auth/network-request-failed':'目前無法連線，請檢查網路。','permission-denied':'雲端存取被拒絕，請確認資料庫規則已設定。','resource-exhausted':'雲端目前已達使用限制，進度仍保存在本機。'})[error.code]||'暫時無法連接雲端，請稍後重試；本機進度會保留。'}
@@ -8,7 +8,7 @@
     callbacks=cb;
     if(!cloud.configured){status('unconfigured');return}
     if(location.protocol==='file:'){status('local-file');return}
-    status('loading');
+    status('restoring');
     try{
       const [app,A,F]=await Promise.all([
         import('https://www.gstatic.com/firebasejs/12.19.0/firebase-app.js'),
@@ -16,6 +16,13 @@
         import('https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore.js')
       ]);
       const firebase=app.initializeApp(window.FIREBASE_CONFIG);api={...A,...F};auth=A.getAuth(firebase);db=F.getFirestore(firebase);
+      // Restore the existing SDK session before migrating its persistence.
+      await auth.authStateReady();
+      let persistent=false;
+      for(const storage of [A.indexedDBLocalPersistence,A.browserLocalPersistence]){
+        try{await A.setPersistence(auth,storage);persistent=true;break}catch(error){/* Try the other durable browser store. */}
+      }
+      if(!persistent)cloud.persistenceWarning='這個瀏覽器無法保留登入狀態，關閉後可能需要重新登入。請使用一般瀏覽視窗，並允許網站儲存資料。';
       A.onAuthStateChanged(auth,user=>{
         ++epoch;unsubscribe?.();clearTimeout(timer);clearTimeout(retryTimer);cloud.user=user;serverReady=false;
         callbacks.account(user);cloud.ready=true;

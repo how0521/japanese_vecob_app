@@ -55,7 +55,7 @@ window.FIREBASE_CONFIG = {
 };
 </script><script>/* Firebase loads only when configured. Local study remains available if it fails. */
 (function(){
-  const cloud=window.KotobaCloud={user:null,status:'local',ready:false,configured:!!window.FIREBASE_CONFIG};
+  const cloud=window.KotobaCloud={user:null,status:window.FIREBASE_CONFIG&&location.protocol!=='file:'?'restoring':'local',ready:false,configured:!!window.FIREBASE_CONFIG,persistenceWarning:''};
   let api,auth,db,callbacks,unsubscribe,timer,retryTimer,epoch=0,running=false,again=false,serverReady=false;
   const status=s=>{cloud.status=s;callbacks?.status()};
   function errorText(error){return ({'auth/popup-blocked':'請允許登入彈出視窗後再試一次。','auth/popup-closed-by-user':'已取消登入，可以繼續使用本機模式。','auth/unauthorized-domain':'此網站尚未加入登入服務的允許網域。','auth/operation-not-allowed':'Google 登入尚未在雲端專案啟用。','auth/network-request-failed':'目前無法連線，請檢查網路。','permission-denied':'雲端存取被拒絕，請確認資料庫規則已設定。','resource-exhausted':'雲端目前已達使用限制，進度仍保存在本機。'})[error.code]||'暫時無法連接雲端，請稍後重試；本機進度會保留。'}
@@ -63,7 +63,7 @@ window.FIREBASE_CONFIG = {
     callbacks=cb;
     if(!cloud.configured){status('unconfigured');return}
     if(location.protocol==='file:'){status('local-file');return}
-    status('loading');
+    status('restoring');
     try{
       const [app,A,F]=await Promise.all([
         import('https://www.gstatic.com/firebasejs/12.19.0/firebase-app.js'),
@@ -71,6 +71,13 @@ window.FIREBASE_CONFIG = {
         import('https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore.js')
       ]);
       const firebase=app.initializeApp(window.FIREBASE_CONFIG);api={...A,...F};auth=A.getAuth(firebase);db=F.getFirestore(firebase);
+      // Restore the existing SDK session before migrating its persistence.
+      await auth.authStateReady();
+      let persistent=false;
+      for(const storage of [A.indexedDBLocalPersistence,A.browserLocalPersistence]){
+        try{await A.setPersistence(auth,storage);persistent=true;break}catch(error){/* Try the other durable browser store. */}
+      }
+      if(!persistent)cloud.persistenceWarning='這個瀏覽器無法保留登入狀態，關閉後可能需要重新登入。請使用一般瀏覽視窗，並允許網站儲存資料。';
       A.onAuthStateChanged(auth,user=>{
         ++epoch;unsubscribe?.();clearTimeout(timer);clearTimeout(retryTimer);cloud.user=user;serverReady=false;
         callbacks.account(user);cloud.ready=true;
@@ -138,8 +145,8 @@ let lastProgressSignature='';
 function save(){const saved=saveLocal(),signature=SyncCore.signature(state.progress);if(signature!==lastProgressSignature){lastProgressSignature=signature;KotobaCloud.changed()}return saved}
 function validateProgress(progress){Leitner.validate(progress,new Set(byId.keys()));const out={};for(const [id,p] of Object.entries(progress)){out[id]={word_id:p.word_id,box:p.box,next_review_date:p.next_review_date,last_result:p.last_result,review_count:p.review_count,first_seen_date:p.first_seen_date};if(p.updated_at&&Number.isFinite(Date.parse(p.updated_at)))out[id].updated_at=p.updated_at}return out}
 function readState(key){const raw=localStorage.getItem(key);if(!raw)return {version:1,progress:{},hideReading:true,session:null};const saved=JSON.parse(raw);if(saved.version!==1||typeof saved.hideReading!=='boolean'||!validSession(saved.session))throw Error('備份格式不正確');saved.progress=validateProgress(saved.progress);return saved}
-function cloudLabel(){return ({local:'訪客模式 · 只存在本機',unconfigured:'雲端設定中 · 只存在本機','local-file':'本機檔案 · 登入請使用線上版',loading:'正在連接雲端…',pending:'已存本機 · 等待同步',syncing:'正在同步至雲端…',synced:'已同步至雲端',offline:'目前離線 · 等待連線同步',error:'尚未完成雲端同步 · 請重試'})[KotobaCloud.status]||'只存在本機'}
-function accountPanel(){return '<section class="panel account-panel"><div class="row"><h2>帳號與雲端保存</h2><span aria-hidden="true">☁</span></div><p class="sync-state" role="status">'+esc(cloudLabel())+'</p>'+(accountUser?'<p>已登入：'+esc(accountUser.email||accountUser.displayName||'Google 帳號')+'</p><p class="muted">換裝置後登入同一帳號，就能取回已同步的進度。學習進度自動同步；每組位置與讀音設定保留於各裝置。</p><div class="actions">'+button('立即同步','sync')+button('登出','logout')+'</div><p>'+button('合併這台裝置的訪客進度','merge-guest','full')+'</p>':'<p>使用 Google 登入，把學習進度保存到雲端，手機、電腦都能接著學。</p>'+button('使用 Google 帳號登入','login','google-login full')+'<p class="muted">'+(!KotobaCloud.configured?'登入功能正在完成設定，目前仍只儲存在本機。':'未登入仍可使用；首次登入後可選擇合併本機訪客進度。')+'</p>')+'</section>'}
+function cloudLabel(){return ({local:'訪客模式 · 只存在本機',unconfigured:'雲端設定中 · 只存在本機','local-file':'本機檔案 · 登入請使用線上版',restoring:'正在恢復登入狀態…',loading:'正在連接雲端…',pending:'已存本機 · 等待同步',syncing:'正在同步至雲端…',synced:'已同步至雲端',offline:'目前離線 · 等待連線同步',error:'尚未完成雲端同步 · 請重試'})[KotobaCloud.status]||'只存在本機'}
+function accountPanel(){return '<section class="panel account-panel"><div class="row"><h2>帳號與雲端保存</h2><span aria-hidden="true">☁</span></div><p class="sync-state" role="status">'+esc(cloudLabel())+'</p>'+(KotobaCloud.persistenceWarning?'<p class="muted">'+esc(KotobaCloud.persistenceWarning)+'</p>':'')+(KotobaCloud.status==='restoring'?'<p>正在確認已保存的帳號，請稍候。</p>':accountUser?'<p>已登入：'+esc(accountUser.email||accountUser.displayName||'Google 帳號')+'</p><p class="muted">換裝置後登入同一帳號，就能取回已同步的進度。學習進度自動同步；每組位置與讀音設定保留於各裝置。</p><div class="actions">'+button('立即同步','sync')+button('登出','logout')+'</div><p>'+button('合併這台裝置的訪客進度','merge-guest','full')+'</p>':'<p>使用 Google 登入，把學習進度保存到雲端，手機、電腦都能接著學。</p>'+button('使用 Google 帳號登入','login','google-login full')+'<p class="muted">'+(!KotobaCloud.configured?'登入功能正在完成設定，目前仍只儲存在本機。':'未登入仍可使用；首次登入後可選擇合併本機訪客進度。')+'</p>')+'</section>'}
 function updateCloudUI(){const banner=document.querySelector('#account-status');if(banner)banner.textContent=cloudLabel();const panel=document.querySelector('.account-panel');if(panel)panel.outerHTML=accountPanel()}
 
 function due(now=Date.now()){return words.filter(w=>state.progress[w.id]&&Date.parse(state.progress[w.id].next_review_date)<=now)}
