@@ -1,10 +1,12 @@
 (function(root){
   const DAY=86400000, intervals=[0,2,4,7,14,30,60];
-  function queue(words, progress, now=Date.now()) {
+  function queue(words, progress, now=Date.now(), random=Math.random) {
     const due=words.filter(w=>progress[w.id] && Date.parse(progress[w.id].next_review_date)<=now)
       .sort((a,b)=>Date.parse(progress[a.id].next_review_date)-Date.parse(progress[b.id].next_review_date));
     const unseen=words.filter(w=>!progress[w.id]);
     const fresh=unseen.some(w=>w.level==='N5')?unseen.filter(w=>w.level==='N5'):unseen.filter(w=>w.level==='N4');
+    // Shuffle only the eligible new-word pool; due reviews keep their schedule order.
+    for(let i=fresh.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[fresh[i],fresh[j]]=[fresh[j],fresh[i]];}
     return [...due,...fresh].slice(0,20).map(w=>w.id);
   }
   function answer(old,id,remember,now=Date.now()) {
