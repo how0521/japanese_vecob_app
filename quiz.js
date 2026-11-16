@@ -7,10 +7,43 @@
     // Exclude ambiguous headwords and annotations rather than presenting multiple valid answers.
     const seen=new Set();return words.filter(w=>{const r=normalize(w.reading);if(!/[\u3400-\u9fff]/u.test(w.word)||! /^[ぁ-ゖー]+$/u.test(r)||readings.get(w.word).size!==1||seen.has(w.word))return false;seen.add(w.word);return true});
   }
+  function confusions(reading){
+    const primary=[],secondary=[],add=(list,value)=>{if(value&&value!==reading&&!list.includes(value))list.push(value)};
+    const groups=['かが','きぎ','くぐ','けげ','こご','さざ','しじ','すず','せぜ','そぞ','ただ','ちぢ','つづ','てで','とど','はばぱ','ひびぴ','ふぶぷ','へべぺ','ほぼぽ'];
+    for(let i=0;i<reading.length;i++){
+      const c=reading[i],replace=value=>reading.slice(0,i)+value+reading.slice(i+1);
+      if(c==='っ')add(primary,replace(''));
+      const group=groups.find(g=>g.includes(c));
+      if(group)for(const other of group)if(other!==c)add(primary,replace(other));
+      const small='ゃゅょぁぃぅぇぉ',large='やゆよあいうえお';
+      if(small.includes(c))add(secondary,replace(large[small.indexOf(c)]));
+      // Long-vowel and one-kana differences also work for words without voicing or sokuon.
+      if(c==='ー')add(secondary,replace(''));
+      if(i>0&&('あいうえお'.includes(c))&&('あいうえお'.includes(reading[i-1])))add(secondary,replace(''));
+      const similar={あ:'お',い:'え',う:'お',え:'い',お:'う',な:'ま',に:'み',ぬ:'む',ね:'め',の:'も',ま:'な',み:'に',む:'ぬ',め:'ね',も:'の',や:'ゆ',ゆ:'よ',よ:'や',ら:'な',り:'に',る:'ぬ',れ:'ね',ろ:'の',わ:'や',を:'お',ん:'む',ゔ:'ぶ'};
+      if(similar[c])add(secondary,replace(similar[c]));
+      const row=['あいうえお','かきくけこ','がぎぐげご','さしすせそ','ざじずぜぞ','たちつてと','だぢづでど','なにぬねの','はひふへほ','ばびぶべぼ','ぱぴぷぺぽ','まみむめも','らりるれろ'].find(r=>r.includes(c));
+      if(row)for(const other of row)if(other!==c)add(secondary,replace(other));
+    }
+    return {primary,secondary};
+  }
+  function options(word,readings,random=Math.random,alternates={}){
+    const answer=normalize(word.reading),valid=new Set([answer,...(alternates[word.id]||[]).map(normalize)]);
+    const {primary,secondary}=confusions(answer);
+    const close=shuffle(primary.filter(r=>!valid.has(r)),random).concat(shuffle(secondary.filter(r=>!valid.has(r)),random));
+    const distractors=[...new Set(close)].slice(0,3);
+    if(!distractors.length)throw Error('此單字沒有可用的易混淆選項。');
+    if(distractors.length<3){
+      const others=shuffle(readings.filter(r=>!valid.has(r)&&!distractors.includes(r)),random).sort((a,b)=>distance(answer,a)-distance(answer,b));
+      distractors.push(...others.slice(0,3-distractors.length));
+    }
+    if(distractors.length<3)throw Error('題庫的不同讀音不足，無法提供四個選項。');
+    return shuffle([answer,...distractors],random);
+  }
   function create(words,random=Math.random,alternates={}){
     const eligible=pool(words),readings=[...new Set(eligible.map(w=>normalize(w.reading)))];
     if(readings.length<4)throw Error('題庫至少需要四種不同讀音，才能開始測驗。');
-    const questions=shuffle(eligible,random).slice(0,20).map(w=>{const answer=normalize(w.reading);const valid=new Set([answer,...(alternates[w.id]||[]).map(normalize)]);const distractors=shuffle(readings.filter(r=>!valid.has(r)),random).sort((a,b)=>distance(answer,a)-distance(answer,b)).slice(0,3);if(distractors.length<3)throw Error('題庫的不同讀音不足，無法提供四個選項。');return {id:w.id,options:shuffle([answer,...distractors],random),selected:null}});
+    const questions=shuffle(eligible,random).slice(0,20).map(w=>({id:w.id,options:options(w,readings,random,alternates),selected:null}));
     return {questions,index:0};
   }
   function validate(quiz,words){
@@ -21,5 +54,5 @@
     return quiz;
   }
   function select(quiz,index){const q=quiz?.questions[quiz.index];if(!q||q.selected!==null||!Number.isInteger(index)||index<0||index>3)return false;q.selected=index;return true}
-  const api={normalize,distance,pool,create,validate,select};if(typeof module!=='undefined')module.exports=api;else root.Quiz=api;
+  const api={normalize,distance,pool,confusions,options,create,validate,select};if(typeof module!=='undefined')module.exports=api;else root.Quiz=api;
 })(globalThis);

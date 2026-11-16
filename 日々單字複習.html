@@ -50,10 +50,43 @@ window.VOCAB_ALT_READINGS = {"n5-0008":["とき"],"n5-0009":["ひらく","ヒラ
     // Exclude ambiguous headwords and annotations rather than presenting multiple valid answers.
     const seen=new Set();return words.filter(w=>{const r=normalize(w.reading);if(!/[\u3400-\u9fff]/u.test(w.word)||! /^[ぁ-ゖー]+$/u.test(r)||readings.get(w.word).size!==1||seen.has(w.word))return false;seen.add(w.word);return true});
   }
+  function confusions(reading){
+    const primary=[],secondary=[],add=(list,value)=>{if(value&&value!==reading&&!list.includes(value))list.push(value)};
+    const groups=['かが','きぎ','くぐ','けげ','こご','さざ','しじ','すず','せぜ','そぞ','ただ','ちぢ','つづ','てで','とど','はばぱ','ひびぴ','ふぶぷ','へべぺ','ほぼぽ'];
+    for(let i=0;i<reading.length;i++){
+      const c=reading[i],replace=value=>reading.slice(0,i)+value+reading.slice(i+1);
+      if(c==='っ')add(primary,replace(''));
+      const group=groups.find(g=>g.includes(c));
+      if(group)for(const other of group)if(other!==c)add(primary,replace(other));
+      const small='ゃゅょぁぃぅぇぉ',large='やゆよあいうえお';
+      if(small.includes(c))add(secondary,replace(large[small.indexOf(c)]));
+      // Long-vowel and one-kana differences also work for words without voicing or sokuon.
+      if(c==='ー')add(secondary,replace(''));
+      if(i>0&&('あいうえお'.includes(c))&&('あいうえお'.includes(reading[i-1])))add(secondary,replace(''));
+      const similar={あ:'お',い:'え',う:'お',え:'い',お:'う',な:'ま',に:'み',ぬ:'む',ね:'め',の:'も',ま:'な',み:'に',む:'ぬ',め:'ね',も:'の',や:'ゆ',ゆ:'よ',よ:'や',ら:'な',り:'に',る:'ぬ',れ:'ね',ろ:'の',わ:'や',を:'お',ん:'む',ゔ:'ぶ'};
+      if(similar[c])add(secondary,replace(similar[c]));
+      const row=['あいうえお','かきくけこ','がぎぐげご','さしすせそ','ざじずぜぞ','たちつてと','だぢづでど','なにぬねの','はひふへほ','ばびぶべぼ','ぱぴぷぺぽ','まみむめも','らりるれろ'].find(r=>r.includes(c));
+      if(row)for(const other of row)if(other!==c)add(secondary,replace(other));
+    }
+    return {primary,secondary};
+  }
+  function options(word,readings,random=Math.random,alternates={}){
+    const answer=normalize(word.reading),valid=new Set([answer,...(alternates[word.id]||[]).map(normalize)]);
+    const {primary,secondary}=confusions(answer);
+    const close=shuffle(primary.filter(r=>!valid.has(r)),random).concat(shuffle(secondary.filter(r=>!valid.has(r)),random));
+    const distractors=[...new Set(close)].slice(0,3);
+    if(!distractors.length)throw Error('此單字沒有可用的易混淆選項。');
+    if(distractors.length<3){
+      const others=shuffle(readings.filter(r=>!valid.has(r)&&!distractors.includes(r)),random).sort((a,b)=>distance(answer,a)-distance(answer,b));
+      distractors.push(...others.slice(0,3-distractors.length));
+    }
+    if(distractors.length<3)throw Error('題庫的不同讀音不足，無法提供四個選項。');
+    return shuffle([answer,...distractors],random);
+  }
   function create(words,random=Math.random,alternates={}){
     const eligible=pool(words),readings=[...new Set(eligible.map(w=>normalize(w.reading)))];
     if(readings.length<4)throw Error('題庫至少需要四種不同讀音，才能開始測驗。');
-    const questions=shuffle(eligible,random).slice(0,20).map(w=>{const answer=normalize(w.reading);const valid=new Set([answer,...(alternates[w.id]||[]).map(normalize)]);const distractors=shuffle(readings.filter(r=>!valid.has(r)),random).sort((a,b)=>distance(answer,a)-distance(answer,b)).slice(0,3);if(distractors.length<3)throw Error('題庫的不同讀音不足，無法提供四個選項。');return {id:w.id,options:shuffle([answer,...distractors],random),selected:null}});
+    const questions=shuffle(eligible,random).slice(0,20).map(w=>({id:w.id,options:options(w,readings,random,alternates),selected:null}));
     return {questions,index:0};
   }
   function validate(quiz,words){
@@ -64,7 +97,7 @@ window.VOCAB_ALT_READINGS = {"n5-0008":["とき"],"n5-0009":["ひらく","ヒラ
     return quiz;
   }
   function select(quiz,index){const q=quiz?.questions[quiz.index];if(!q||q.selected!==null||!Number.isInteger(index)||index<0||index>3)return false;q.selected=index;return true}
-  const api={normalize,distance,pool,create,validate,select};if(typeof module!=='undefined')module.exports=api;else root.Quiz=api;
+  const api={normalize,distance,pool,confusions,options,create,validate,select};if(typeof module!=='undefined')module.exports=api;else root.Quiz=api;
 })(globalThis);
 </script><script>(function(root){
   // A stale device must not erase words learned elsewhere or undo newer reviews.
@@ -190,8 +223,8 @@ function normalizeState(saved){
 function star(id){const selected=!!state.favorites?.[id];return `<button class="favorite" data-favorite="${esc(id)}" aria-pressed="${selected}" aria-label="${selected?'取消收藏':'收藏'} ${esc(byId.get(id).word)}">${selected?'★':'☆'}</button>`}
 function quizView(){
  const s=state.quiz;
- if(!s)return `<section class="review"><div class="eyebrow">READING QUIZ</div><h1>看漢字，選讀音。</h1><p>從 N5／N4 含漢字且讀音明確的單字中，隨機抽出 20 題。每題四選一，作答後立即揭曉答案。</p><p class="muted">測驗不影響 Box 或複習排程；進度與本次復盤會保存在這台裝置。題庫不足時使用全部可用題目。</p>${button('開始測驗','quiz-start','primary')}</section>`;
- if(s.index===s.questions.length){const correct=s.questions.filter(q=>q.options[q.selected]===Quiz.normalize(byId.get(q.id).reading)).length;return `<section class="review"><h1>測驗完成</h1><p class="quiz-score">正確率 ${Math.round(correct/s.questions.length*100)}% · ${correct} / ${s.questions.length} 題</p><div class="actions">${button('再測一次','quiz-start','primary')}${button('回首頁','home')}</div><h2 style="margin-top:28px">逐題復盤</h2>${s.questions.map((q,i)=>{const w=byId.get(q.id),answer=Quiz.normalize(w.reading),ok=q.options[q.selected]===answer;return `<article class="panel quiz-result"><div class="row"><h2>${i+1}. <span lang="ja">${esc(w.word)}</span></h2>${star(w.id)}</div><p>${ok?'✓ 答對':'✕ 答錯'} · 你的回答：<span lang="ja">${esc(q.options[q.selected])}</span><br>正確讀音：<span lang="ja">${esc(answer)}</span><br>${esc(w.meaning)}</p></article>`}).join('')}</section>`}
+ if(!s)return `<section class="review"><div class="eyebrow">READING QUIZ</div><h1>看漢字，選讀音。</h1><p>從 N5／N4 含漢字且讀音明確的單字中，隨機抽出 20 題。每題四選一，至少一個選項僅有細微讀音差異，作答後立即揭曉答案。</p><p class="muted">測驗不影響 Box 或複習排程；進度與本次復盤會保存在這台裝置。題庫不足時使用全部可用題目。</p>${button('開始測驗','quiz-start','primary')}</section>`;
+ if(s.index===s.questions.length){const correct=s.questions.filter(q=>q.options[q.selected]===Quiz.normalize(byId.get(q.id).reading)).length;return `<section class="review"><h1>測驗完成</h1><p class="quiz-score">正確率 ${Math.round(correct/s.questions.length*100)}% · ${correct} / ${s.questions.length} 題</p><div class="actions">${button('再測一次','quiz-start','primary')}${button('回首頁','home')}</div><h2 style="margin-top:28px">逐題復盤</h2><p class="muted">點每個單字右上角的 ☆ 加入收藏，再按 ★ 即可取消；可到「單字庫 → ★ 收藏」集中複習。</p>${s.questions.map((q,i)=>{const w=byId.get(q.id),answer=Quiz.normalize(w.reading),ok=q.options[q.selected]===answer;return `<article class="panel quiz-result"><div class="row"><h2>${i+1}. <span lang="ja">${esc(w.word)}</span></h2>${star(w.id)}</div><p>${ok?'✓ 答對':'✕ 答錯'} · 你的回答：<span lang="ja">${esc(q.options[q.selected])}</span><br>正確讀音：<span lang="ja">${esc(answer)}</span><br>${esc(w.meaning)}</p></article>`}).join('')}</section>`}
  const q=s.questions[s.index],w=byId.get(q.id),answer=Quiz.normalize(w.reading),answered=q.selected!==null;
  return `<section class="review"><div class="review-head">${button('← 暫停並回首頁','home')}<span>第 ${s.index+1} / ${s.questions.length} 題</span></div><div class="track"><i style="width:${s.index/s.questions.length*100}%"></i></div><article class="card"><div class="row"><span class="badge">${w.level}</span>${star(w.id)}</div><h1 class="word" lang="ja">${esc(w.word)}</h1><p>請選出正確讀音</p><div class="quiz-options">${q.options.map((o,i)=>`<button data-answer="${i}" ${answered?'disabled':''} class="${answered?(o===answer?'correct':i===q.selected?'incorrect':''):''}" lang="ja">${esc(o)}${answered?(o===answer?' ✓':i===q.selected?' ✕':''):''}</button>`).join('')}</div><div role="status" aria-live="polite">${answered?`<p>${q.options[q.selected]===answer?'✓ 答對了！':'✕ 答錯了。'} 正確讀音：<span lang="ja">${esc(answer)}</span><br>${esc(w.meaning)}</p>`:''}</div></article>${answered?button(s.index===s.questions.length-1?'查看測驗結果':'下一題 →','quiz-next','primary full'):''}</section>`;
 }
