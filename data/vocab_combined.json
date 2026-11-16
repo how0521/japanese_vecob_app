@@ -1200,14 +1200,15 @@
   },
   {
     "id": "n5-0110",
-    "word": "伯父; 叔父さん",
+    "word": "伯父さん; 叔父さん",
     "reading": "おじさん",
     "meaning": "伯父；叔父；舅舅；叔叔",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N5",
-    "meaning_en": "uncle, middle-aged man"
+    "meaning_en": "uncle, middle-aged man",
+    "word_original": "伯父; 叔父さん"
   },
   {
     "id": "n5-0111",
@@ -2609,13 +2610,14 @@
   {
     "id": "n5-0238",
     "word": "結婚",
-    "reading": "けっこん (する)",
+    "reading": "けっこん",
     "meaning": "結婚",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N5",
-    "meaning_en": "marriage (get married)"
+    "meaning_en": "marriage (get married)",
+    "reading_original": "けっこん (する)"
   },
   {
     "id": "n5-0239",
@@ -3170,13 +3172,14 @@
   {
     "id": "n5-0289",
     "word": "散歩",
-    "reading": "さんぽ (する)",
+    "reading": "さんぽ",
     "meaning": "散步",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N5",
-    "meaning_en": "walk, stroll"
+    "meaning_en": "walk, stroll",
+    "reading_original": "さんぽ (する)"
   },
   {
     "id": "n5-0290",
@@ -3457,12 +3460,13 @@
     "id": "n5-0315",
     "word": "～中",
     "reading": "～じゅう",
-    "meaning": "～中；在……期間",
+    "meaning": "整個……期間；整個……範圍（如一日中、世界中）",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N5",
-    "meaning_en": "during, while"
+    "meaning_en": "during, while",
+    "meaning_original": "～中；在……期間"
   },
   {
     "id": "n5-0316",
@@ -3578,12 +3582,13 @@
     "id": "n5-0326",
     "word": "～人",
     "reading": "～じん",
-    "meaning": "～人（人數量詞）",
+    "meaning": "～人（表示國籍、地域或身分，如日本人；不是人數量詞）",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N5",
-    "meaning_en": "counter for people"
+    "meaning_en": "counter for people",
+    "meaning_original": "～人（人數量詞）"
   },
   {
     "id": "n5-0327",
@@ -3940,13 +3945,14 @@
   {
     "id": "n5-0359",
     "word": "掃除",
-    "reading": "そうじ (する)",
+    "reading": "そうじ",
     "meaning": "打掃",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N5",
-    "meaning_en": "cleaning, sweeping"
+    "meaning_en": "cleaning, sweeping",
+    "reading_original": "そうじ (する)"
   },
   {
     "id": "n5-0360",
@@ -4952,13 +4958,14 @@
   {
     "id": "n5-0451",
     "word": "十",
-    "reading": "(〜を) とお",
+    "reading": "とお",
     "meaning": "十",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N5",
-    "meaning_en": "ten (~)"
+    "meaning_en": "ten (~)",
+    "reading_original": "(〜を) とお"
   },
   {
     "id": "n5-0452",
@@ -6580,13 +6587,14 @@
   {
     "id": "n5-0599",
     "word": "勉強",
-    "reading": "べんきょう (する)",
+    "reading": "べんきょう",
     "meaning": "學習；讀書",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N5",
-    "meaning_en": "study"
+    "meaning_en": "study",
+    "reading_original": "べんきょう (する)"
   },
   {
     "id": "n5-0600",
@@ -7657,14 +7665,16 @@
   },
   {
     "id": "n5-0697",
-    "word": "ラジオカセ",
-    "reading": "ラジオカセ",
+    "word": "ラジカセ",
+    "reading": "ラジカセ",
     "meaning": "收錄音機",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N5",
-    "meaning_en": "radio cassette player"
+    "meaning_en": "radio cassette player",
+    "word_original": "ラジオカセ",
+    "reading_original": "ラジオカセ"
   },
   {
     "id": "n5-0698",
@@ -7768,13 +7778,14 @@
   {
     "id": "n5-0707",
     "word": "練習",
-    "reading": "れんしゅう (する)",
+    "reading": "れんしゅう",
     "meaning": "練習",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N5",
-    "meaning_en": "(to) practice"
+    "meaning_en": "(to) practice",
+    "reading_original": "れんしゅう (する)"
   },
   {
     "id": "n5-0708",
@@ -8099,12 +8110,13 @@
     "id": "n4-0019",
     "word": "～月",
     "reading": "～つき",
-    "meaning": "月；月份",
+    "meaning": "～個月（期間，如一月〔ひとつき〕）",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "month"
+    "meaning_en": "month",
+    "meaning_original": "月；月份"
   },
   {
     "id": "n4-0020",
@@ -8219,13 +8231,14 @@
   {
     "id": "n4-0030",
     "word": "運動",
-    "reading": "うんどうする",
+    "reading": "うんどう",
     "meaning": "運動",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "exercise"
+    "meaning_en": "exercise",
+    "reading_original": "うんどうする"
   },
   {
     "id": "n4-0031",
@@ -8296,13 +8309,14 @@
   {
     "id": "n4-0037",
     "word": "心配",
-    "reading": "しんぱいする",
+    "reading": "しんぱい",
     "meaning": "擔心",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "worry, concern"
+    "meaning_en": "worry, concern",
+    "reading_original": "しんぱいする"
   },
   {
     "id": "n4-0038",
@@ -9110,14 +9124,16 @@
   },
   {
     "id": "n4-0111",
-    "word": "うそ",
-    "reading": "嘘",
+    "word": "嘘",
+    "reading": "うそ",
     "meaning": "謊言",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "lie"
+    "meaning_en": "lie",
+    "word_original": "うそ",
+    "reading_original": "嘘"
   },
   {
     "id": "n4-0112",
@@ -9221,13 +9237,14 @@
   {
     "id": "n4-0121",
     "word": "出席",
-    "reading": "しゅっせきする",
+    "reading": "しゅっせき",
     "meaning": "出席",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "attendance"
+    "meaning_en": "attendance",
+    "reading_original": "しゅっせきする"
   },
   {
     "id": "n4-0122",
@@ -9264,14 +9281,15 @@
   },
   {
     "id": "n4-0125",
-    "word": "建て",
+    "word": "～建て",
     "reading": "～だて",
     "meaning": "～層樓建築",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "~ storied, separate housing"
+    "meaning_en": "~ storied, separate housing",
+    "word_original": "建て"
   },
   {
     "id": "n4-0126",
@@ -9628,13 +9646,14 @@
   {
     "id": "n4-0158",
     "word": "故障",
-    "reading": "こしょうする",
+    "reading": "こしょう",
     "meaning": "故障",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "breakdown"
+    "meaning_en": "breakdown",
+    "reading_original": "こしょうする"
   },
   {
     "id": "n4-0159",
@@ -9771,13 +9790,14 @@
   {
     "id": "n4-0171",
     "word": "準備",
-    "reading": "じゅんびする",
+    "reading": "じゅんび",
     "meaning": "準備",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "prepare"
+    "meaning_en": "prepare",
+    "reading_original": "じゅんびする"
   },
   {
     "id": "n4-0172",
@@ -10474,14 +10494,16 @@
   },
   {
     "id": "n4-0235",
-    "word": "いただく",
-    "reading": "頂く",
+    "word": "頂く",
+    "reading": "いただく",
     "meaning": "吃；喝；領受（謙讓語）",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "-- extra-modest expression for たべる and のむ; humble expression for もらう --"
+    "meaning_en": "-- extra-modest expression for たべる and のむ; humble expression for もらう --",
+    "word_original": "いただく",
+    "reading_original": "頂く"
   },
   {
     "id": "n4-0236",
@@ -10683,14 +10705,16 @@
   },
   {
     "id": "n4-0254",
-    "word": "あいさつする",
-    "reading": "挨拶",
+    "word": "挨拶する",
+    "reading": "あいさつする",
     "meaning": "打招呼；問候",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "greet(ing)"
+    "meaning_en": "greet(ing)",
+    "word_original": "あいさつする",
+    "reading_original": "挨拶"
   },
   {
     "id": "n4-0255",
@@ -10937,13 +10961,14 @@
   {
     "id": "n4-0277",
     "word": "運転",
-    "reading": "うんてんする",
+    "reading": "うんてん",
     "meaning": "駕駛",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "driving"
+    "meaning_en": "driving",
+    "reading_original": "うんてんする"
   },
   {
     "id": "n4-0278",
@@ -11080,13 +11105,14 @@
   {
     "id": "n4-0290",
     "word": "案内",
-    "reading": "あんないする",
+    "reading": "あんない",
     "meaning": "引導；介紹",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "information, guidance"
+    "meaning_en": "information, guidance",
+    "reading_original": "あんないする"
   },
   {
     "id": "n4-0291",
@@ -11157,13 +11183,14 @@
   {
     "id": "n4-0297",
     "word": "招待",
-    "reading": "しょうたいする",
+    "reading": "しょうたい",
     "meaning": "招待；邀請",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "invitation"
+    "meaning_en": "invitation",
+    "reading_original": "しょうたいする"
   },
   {
     "id": "n4-0298",
@@ -11290,13 +11317,14 @@
   {
     "id": "n4-0309",
     "word": "ごらんになる",
-    "reading": "",
+    "reading": "ごらんになる",
     "meaning": "看（尊敬語）",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "-- honorific expression for みる --"
+    "meaning_en": "-- honorific expression for みる --",
+    "reading_original": ""
   },
   {
     "id": "n4-0310",
@@ -11554,13 +11582,14 @@
   {
     "id": "n4-0333",
     "word": "遠慮",
-    "reading": "えんりょする",
+    "reading": "えんりょ",
     "meaning": "客氣；顧慮；婉拒",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "restraint, reserve, hesitate"
+    "meaning_en": "restraint, reserve, hesitate",
+    "reading_original": "えんりょする"
   },
   {
     "id": "n4-0334",
@@ -11664,13 +11693,14 @@
   {
     "id": "n4-0343",
     "word": "入学",
-    "reading": "にゅうがくする",
+    "reading": "にゅうがく",
     "meaning": "入學",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "entry to school or university"
+    "meaning_en": "entry to school or university",
+    "reading_original": "にゅうがくする"
   },
   {
     "id": "n4-0344",
@@ -11762,14 +11792,16 @@
   },
   {
     "id": "n4-0352",
-    "word": "いっぱい",
-    "reading": "一杯",
+    "word": "一杯",
+    "reading": "いっぱい",
     "meaning": "滿滿的；很多",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "full, to the utmost"
+    "meaning_en": "full, to the utmost",
+    "word_original": "いっぱい",
+    "reading_original": "一杯"
   },
   {
     "id": "n4-0353",
@@ -11807,13 +11839,14 @@
   {
     "id": "n4-0356",
     "word": "生産",
-    "reading": "せいさんする",
+    "reading": "せいさん",
     "meaning": "生產",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "production; to produce"
+    "meaning_en": "production; to produce",
+    "reading_original": "せいさんする"
   },
   {
     "id": "n4-0357",
@@ -12313,13 +12346,14 @@
   {
     "id": "n4-0402",
     "word": "計画",
-    "reading": "けいかくする",
+    "reading": "けいかく",
     "meaning": "計畫",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "plan, project, schedule"
+    "meaning_en": "plan, project, schedule",
+    "reading_original": "けいかくする"
   },
   {
     "id": "n4-0403",
@@ -12489,13 +12523,14 @@
   {
     "id": "n4-0418",
     "word": "支度",
-    "reading": "したくする",
+    "reading": "したく",
     "meaning": "準備",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "preparation"
+    "meaning_en": "preparation",
+    "reading_original": "したくする"
   },
   {
     "id": "n4-0419",
@@ -12665,13 +12700,14 @@
   {
     "id": "n4-0434",
     "word": "お金持ち",
-    "reading": "かねもち; おかねもち",
+    "reading": "おかねもち",
     "meaning": "有錢人",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "rich person"
+    "meaning_en": "rich person",
+    "reading_original": "かねもち; おかねもち"
   },
   {
     "id": "n4-0435",
@@ -12818,14 +12854,15 @@
   },
   {
     "id": "n4-0448",
-    "word": "堅; 硬; 固い",
+    "word": "堅い; 硬い; 固い",
     "reading": "かたい",
     "meaning": "硬的；堅固的",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "solid, hard, firm"
+    "meaning_en": "solid, hard, firm",
+    "word_original": "堅; 硬; 固い"
   },
   {
     "id": "n4-0449",
@@ -13006,13 +13043,14 @@
   {
     "id": "n4-0465",
     "word": "放送",
-    "reading": "ほうそうする",
+    "reading": "ほうそう",
     "meaning": "廣播；播送",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "broadcasting"
+    "meaning_en": "broadcasting",
+    "reading_original": "ほうそうする"
   },
   {
     "id": "n4-0466",
@@ -13182,13 +13220,14 @@
   {
     "id": "n4-0481",
     "word": "承知",
-    "reading": "しょうちする",
+    "reading": "しょうち",
     "meaning": "知道；同意；答應",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "consent, acceptance"
+    "meaning_en": "consent, acceptance",
+    "reading_original": "しょうちする"
   },
   {
     "id": "n4-0482",
@@ -13456,14 +13495,15 @@
   },
   {
     "id": "n4-0506",
-    "word": "下る",
+    "word": "下がる",
     "reading": "さがる",
     "meaning": "下降；往下走",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "to descend, to drop, to fall"
+    "meaning_en": "to descend, to drop, to fall",
+    "word_original": "下る"
   },
   {
     "id": "n4-0507",
@@ -13578,13 +13618,14 @@
   {
     "id": "n4-0517",
     "word": "退院",
-    "reading": "たいいんする",
+    "reading": "たいいん",
     "meaning": "出院",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "leaving hospital"
+    "meaning_en": "leaving hospital",
+    "reading_original": "たいいんする"
   },
   {
     "id": "n4-0518",
@@ -13809,13 +13850,14 @@
   {
     "id": "n4-0538",
     "word": "世話",
-    "reading": "せわする",
+    "reading": "せわ",
     "meaning": "照顧",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "looking after; to look after"
+    "meaning_en": "looking after; to look after",
+    "reading_original": "せわする"
   },
   {
     "id": "n4-0539",
@@ -13951,25 +13993,28 @@
   },
   {
     "id": "n4-0551",
-    "word": "かっこう",
-    "reading": "格好",
+    "word": "格好",
+    "reading": "かっこう",
     "meaning": "外表；樣子；姿勢",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "appearance, manner, shape, form, posture"
+    "meaning_en": "appearance, manner, shape, form, posture",
+    "word_original": "かっこう",
+    "reading_original": "格好"
   },
   {
     "id": "n4-0552",
     "word": "かまう",
-    "reading": "",
+    "reading": "かまう",
     "meaning": "在意；理會",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "to mind, to care about, to be concerned about"
+    "meaning_en": "to mind, to care about, to be concerned about",
+    "reading_original": ""
   },
   {
     "id": "n4-0553",
@@ -14007,24 +14052,26 @@
   {
     "id": "n4-0556",
     "word": "出発",
-    "reading": "しゅっぱつする",
+    "reading": "しゅっぱつ",
     "meaning": "出發",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "departure"
+    "meaning_en": "departure",
+    "reading_original": "しゅっぱつする"
   },
   {
     "id": "n4-0557",
     "word": "拝見",
-    "reading": "はいけんする",
+    "reading": "はいけん",
     "meaning": "看（謙讓語）",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "(humble) (polite) seeing, look at"
+    "meaning_en": "(humble) (polite) seeing, look at",
+    "reading_original": "はいけんする"
   },
   {
     "id": "n4-0558",
@@ -14458,13 +14505,14 @@
   {
     "id": "n4-0597",
     "word": "経験",
-    "reading": "けいけんする",
+    "reading": "けいけん",
     "meaning": "經驗",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "experience"
+    "meaning_en": "experience",
+    "reading_original": "けいけんする"
   },
   {
     "id": "n4-0598",
@@ -14611,14 +14659,15 @@
   },
   {
     "id": "n4-0611",
-    "word": "真中",
+    "word": "真ん中",
     "reading": "まんなか",
     "meaning": "正中央",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "middle, center"
+    "meaning_en": "middle, center",
+    "word_original": "真中"
   },
   {
     "id": "n4-0612",
@@ -14733,13 +14782,14 @@
   {
     "id": "n4-0622",
     "word": "入院",
-    "reading": "にゅういんする",
+    "reading": "にゅういん",
     "meaning": "住院",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "hospitalization"
+    "meaning_en": "hospitalization",
+    "reading_original": "にゅういんする"
   },
   {
     "id": "n4-0623",
@@ -14810,13 +14860,14 @@
   {
     "id": "n4-0629",
     "word": "相談",
-    "reading": "そうだんする",
+    "reading": "そうだん",
     "meaning": "商量；諮詢",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "consultation"
+    "meaning_en": "consultation",
+    "reading_original": "そうだんする"
   },
   {
     "id": "n4-0630",
@@ -14876,24 +14927,27 @@
   {
     "id": "n4-0635",
     "word": "食事",
-    "reading": "しょくじする",
+    "reading": "しょくじ",
     "meaning": "用餐；餐點",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "meal"
+    "meaning_en": "meal",
+    "reading_original": "しょくじする"
   },
   {
     "id": "n4-0636",
-    "word": "おかげ",
-    "reading": "お陰",
+    "word": "お陰",
+    "reading": "おかげ",
     "meaning": "多虧；托……的福",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "thanks or owing to"
+    "meaning_en": "thanks or owing to",
+    "word_original": "おかげ",
+    "reading_original": "お陰"
   },
   {
     "id": "n4-0637",
@@ -14975,13 +15029,14 @@
   {
     "id": "n4-0644",
     "word": "生活",
-    "reading": "せいかつする",
+    "reading": "せいかつ",
     "meaning": "生活",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "living, life; to live"
+    "meaning_en": "living, life; to live",
+    "reading_original": "せいかつする"
   },
   {
     "id": "n4-0645",
@@ -15074,13 +15129,14 @@
   {
     "id": "n4-0653",
     "word": "輸出",
-    "reading": "ゆしゅつする",
+    "reading": "ゆしゅつ",
     "meaning": "出口；外銷",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "export"
+    "meaning_en": "export",
+    "reading_original": "ゆしゅつする"
   },
   {
     "id": "n4-0654",
@@ -15106,14 +15162,16 @@
   },
   {
     "id": "n4-0656",
-    "word": "うれしい",
-    "reading": "嬉しい",
+    "word": "嬉しい",
+    "reading": "うれしい",
     "meaning": "高興的",
     "pos": "",
     "example_jp": "",
     "example_zh": "",
     "level": "N4",
-    "meaning_en": "to be happy; to be glad"
+    "meaning_en": "to be happy; to be glad",
+    "word_original": "うれしい",
+    "reading_original": "嬉しい"
   },
   {
     "id": "n4-0657",

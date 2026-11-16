@@ -1,0 +1,484 @@
+[
+  {
+    "id": "n5-0110",
+    "changes": {
+      "word": {
+        "before": "伯父; 叔父さん",
+        "after": "伯父さん; 叔父さん"
+      }
+    }
+  },
+  {
+    "id": "n5-0238",
+    "changes": {
+      "reading": {
+        "before": "けっこん (する)",
+        "after": "けっこん"
+      }
+    }
+  },
+  {
+    "id": "n5-0289",
+    "changes": {
+      "reading": {
+        "before": "さんぽ (する)",
+        "after": "さんぽ"
+      }
+    }
+  },
+  {
+    "id": "n5-0315",
+    "changes": {
+      "meaning": {
+        "before": "～中；在……期間",
+        "after": "整個……期間；整個……範圍（如一日中、世界中）"
+      }
+    }
+  },
+  {
+    "id": "n5-0326",
+    "changes": {
+      "meaning": {
+        "before": "～人（人數量詞）",
+        "after": "～人（表示國籍、地域或身分，如日本人；不是人數量詞）"
+      }
+    }
+  },
+  {
+    "id": "n5-0359",
+    "changes": {
+      "reading": {
+        "before": "そうじ (する)",
+        "after": "そうじ"
+      }
+    }
+  },
+  {
+    "id": "n5-0451",
+    "changes": {
+      "reading": {
+        "before": "(〜を) とお",
+        "after": "とお"
+      }
+    }
+  },
+  {
+    "id": "n5-0599",
+    "changes": {
+      "reading": {
+        "before": "べんきょう (する)",
+        "after": "べんきょう"
+      }
+    }
+  },
+  {
+    "id": "n5-0697",
+    "changes": {
+      "word": {
+        "before": "ラジオカセ",
+        "after": "ラジカセ"
+      },
+      "reading": {
+        "before": "ラジオカセ",
+        "after": "ラジカセ"
+      }
+    }
+  },
+  {
+    "id": "n5-0707",
+    "changes": {
+      "reading": {
+        "before": "れんしゅう (する)",
+        "after": "れんしゅう"
+      }
+    }
+  },
+  {
+    "id": "n4-0019",
+    "changes": {
+      "meaning": {
+        "before": "月；月份",
+        "after": "～個月（期間，如一月〔ひとつき〕）"
+      }
+    }
+  },
+  {
+    "id": "n4-0030",
+    "changes": {
+      "reading": {
+        "before": "うんどうする",
+        "after": "うんどう"
+      }
+    }
+  },
+  {
+    "id": "n4-0037",
+    "changes": {
+      "reading": {
+        "before": "しんぱいする",
+        "after": "しんぱい"
+      }
+    }
+  },
+  {
+    "id": "n4-0111",
+    "changes": {
+      "word": {
+        "before": "うそ",
+        "after": "嘘"
+      },
+      "reading": {
+        "before": "嘘",
+        "after": "うそ"
+      }
+    }
+  },
+  {
+    "id": "n4-0121",
+    "changes": {
+      "reading": {
+        "before": "しゅっせきする",
+        "after": "しゅっせき"
+      }
+    }
+  },
+  {
+    "id": "n4-0125",
+    "changes": {
+      "word": {
+        "before": "建て",
+        "after": "～建て"
+      }
+    }
+  },
+  {
+    "id": "n4-0158",
+    "changes": {
+      "reading": {
+        "before": "こしょうする",
+        "after": "こしょう"
+      }
+    }
+  },
+  {
+    "id": "n4-0171",
+    "changes": {
+      "reading": {
+        "before": "じゅんびする",
+        "after": "じゅんび"
+      }
+    }
+  },
+  {
+    "id": "n4-0235",
+    "changes": {
+      "word": {
+        "before": "いただく",
+        "after": "頂く"
+      },
+      "reading": {
+        "before": "頂く",
+        "after": "いただく"
+      }
+    }
+  },
+  {
+    "id": "n4-0254",
+    "changes": {
+      "word": {
+        "before": "あいさつする",
+        "after": "挨拶する"
+      },
+      "reading": {
+        "before": "挨拶",
+        "after": "あいさつする"
+      }
+    }
+  },
+  {
+    "id": "n4-0277",
+    "changes": {
+      "reading": {
+        "before": "うんてんする",
+        "after": "うんてん"
+      }
+    }
+  },
+  {
+    "id": "n4-0290",
+    "changes": {
+      "reading": {
+        "before": "あんないする",
+        "after": "あんない"
+      }
+    }
+  },
+  {
+    "id": "n4-0297",
+    "changes": {
+      "reading": {
+        "before": "しょうたいする",
+        "after": "しょうたい"
+      }
+    }
+  },
+  {
+    "id": "n4-0309",
+    "changes": {
+      "reading": {
+        "before": "",
+        "after": "ごらんになる"
+      }
+    }
+  },
+  {
+    "id": "n4-0333",
+    "changes": {
+      "reading": {
+        "before": "えんりょする",
+        "after": "えんりょ"
+      }
+    }
+  },
+  {
+    "id": "n4-0343",
+    "changes": {
+      "reading": {
+        "before": "にゅうがくする",
+        "after": "にゅうがく"
+      }
+    }
+  },
+  {
+    "id": "n4-0352",
+    "changes": {
+      "word": {
+        "before": "いっぱい",
+        "after": "一杯"
+      },
+      "reading": {
+        "before": "一杯",
+        "after": "いっぱい"
+      }
+    }
+  },
+  {
+    "id": "n4-0356",
+    "changes": {
+      "reading": {
+        "before": "せいさんする",
+        "after": "せいさん"
+      }
+    }
+  },
+  {
+    "id": "n4-0402",
+    "changes": {
+      "reading": {
+        "before": "けいかくする",
+        "after": "けいかく"
+      }
+    }
+  },
+  {
+    "id": "n4-0418",
+    "changes": {
+      "reading": {
+        "before": "したくする",
+        "after": "したく"
+      }
+    }
+  },
+  {
+    "id": "n4-0434",
+    "changes": {
+      "reading": {
+        "before": "かねもち; おかねもち",
+        "after": "おかねもち"
+      }
+    }
+  },
+  {
+    "id": "n4-0448",
+    "changes": {
+      "word": {
+        "before": "堅; 硬; 固い",
+        "after": "堅い; 硬い; 固い"
+      }
+    }
+  },
+  {
+    "id": "n4-0465",
+    "changes": {
+      "reading": {
+        "before": "ほうそうする",
+        "after": "ほうそう"
+      }
+    }
+  },
+  {
+    "id": "n4-0481",
+    "changes": {
+      "reading": {
+        "before": "しょうちする",
+        "after": "しょうち"
+      }
+    }
+  },
+  {
+    "id": "n4-0506",
+    "changes": {
+      "word": {
+        "before": "下る",
+        "after": "下がる"
+      }
+    }
+  },
+  {
+    "id": "n4-0517",
+    "changes": {
+      "reading": {
+        "before": "たいいんする",
+        "after": "たいいん"
+      }
+    }
+  },
+  {
+    "id": "n4-0538",
+    "changes": {
+      "reading": {
+        "before": "せわする",
+        "after": "せわ"
+      }
+    }
+  },
+  {
+    "id": "n4-0551",
+    "changes": {
+      "word": {
+        "before": "かっこう",
+        "after": "格好"
+      },
+      "reading": {
+        "before": "格好",
+        "after": "かっこう"
+      }
+    }
+  },
+  {
+    "id": "n4-0552",
+    "changes": {
+      "reading": {
+        "before": "",
+        "after": "かまう"
+      }
+    }
+  },
+  {
+    "id": "n4-0556",
+    "changes": {
+      "reading": {
+        "before": "しゅっぱつする",
+        "after": "しゅっぱつ"
+      }
+    }
+  },
+  {
+    "id": "n4-0557",
+    "changes": {
+      "reading": {
+        "before": "はいけんする",
+        "after": "はいけん"
+      }
+    }
+  },
+  {
+    "id": "n4-0597",
+    "changes": {
+      "reading": {
+        "before": "けいけんする",
+        "after": "けいけん"
+      }
+    }
+  },
+  {
+    "id": "n4-0611",
+    "changes": {
+      "word": {
+        "before": "真中",
+        "after": "真ん中"
+      }
+    }
+  },
+  {
+    "id": "n4-0622",
+    "changes": {
+      "reading": {
+        "before": "にゅういんする",
+        "after": "にゅういん"
+      }
+    }
+  },
+  {
+    "id": "n4-0629",
+    "changes": {
+      "reading": {
+        "before": "そうだんする",
+        "after": "そうだん"
+      }
+    }
+  },
+  {
+    "id": "n4-0635",
+    "changes": {
+      "reading": {
+        "before": "しょくじする",
+        "after": "しょくじ"
+      }
+    }
+  },
+  {
+    "id": "n4-0636",
+    "changes": {
+      "word": {
+        "before": "おかげ",
+        "after": "お陰"
+      },
+      "reading": {
+        "before": "お陰",
+        "after": "おかげ"
+      }
+    }
+  },
+  {
+    "id": "n4-0644",
+    "changes": {
+      "reading": {
+        "before": "せいかつする",
+        "after": "せいかつ"
+      }
+    }
+  },
+  {
+    "id": "n4-0653",
+    "changes": {
+      "reading": {
+        "before": "ゆしゅつする",
+        "after": "ゆしゅつ"
+      }
+    }
+  },
+  {
+    "id": "n4-0656",
+    "changes": {
+      "word": {
+        "before": "うれしい",
+        "after": "嬉しい"
+      },
+      "reading": {
+        "before": "嬉しい",
+        "after": "うれしい"
+      }
+    }
+  }
+]

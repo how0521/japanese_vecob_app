@@ -40,7 +40,7 @@
         const remote=callbacks.validate(data?.progress||{});
         serverReady=true;
         callbacks.merge(remote);
-        if(SyncCore.signature(callbacks.progress())!==SyncCore.signature(remote))cloud.changed();else status('synced');
+        if(SyncCore.signature(data?.progress||{})!==SyncCore.signature(remote)||SyncCore.signature(callbacks.progress())!==SyncCore.signature(remote))cloud.changed();else status('synced');
       }catch(error){serverReady=false;status('error');callbacks.message('雲端資料格式無法讀取；已保留本機資料，尚未覆寫雲端。')}
     },error=>{serverReady=false;status('error');callbacks.message(errorText(error))});
   }
