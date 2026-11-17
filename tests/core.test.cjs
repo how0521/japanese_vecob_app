@@ -5,7 +5,7 @@ function old(box){return {word_id:words[0].id,box,next_review_date:'2027-01-15T0
 test('five-box schedule, graduation cap and forgetting',()=>{let p;for(let box=1;box<=5;box++){p=L.answer(p,'a',true,now);assert.equal(p.box,box);assert.equal(Date.parse(p.next_review_date),now+L.intervals[box]*L.DAY)}assert.equal(L.answer(p,'a',true,now).box,5);const f=L.answer(p,'a',false,now);assert.equal(f.box,0);assert.equal(Date.parse(f.next_review_date),now+60000);assert.equal(f.review_count,6)});
 test('legacy schedules migrate once without delaying due words or losing counts',()=>{for(let box=0;box<=6;box++){const p=old(box),input={[p.word_id]:p};L.validate(input,ids);const out=L.migrate(input),m=out[p.word_id];assert.equal(m.box,Math.min(5,box));assert.equal(m.review_count,p.review_count);assert.ok(Date.parse(m.next_review_date)<=Date.parse(p.next_review_date));assert.deepEqual(L.migrate(out),out);assert.equal(p.box,box)}const p=old(6);assert.equal(L.migrate({[p.word_id]:p})[p.word_id].next_review_date,'2026-11-30T04:00:00.000Z');assert.throws(()=>L.validate({[p.word_id]:{...p,schedule_version:2}},ids))});
 test('queue keeps due priority, 20 cap, N5 gate and empty behavior',()=>{const list=[{id:'a',level:'N4'},{id:'b',level:'N5'},{id:'c',level:'N4'}];assert.deepEqual(L.queue(list,{},now,()=>0),['b']);assert.deepEqual(L.queue(list,{a:{next_review_date:new Date(now-1).toISOString()}},now),['a','b']);assert.deepEqual(L.queue([],{}),[]);assert.equal(L.queue(words,{},now).length,20)});
-test('random quizzes have unique prompts, four distinct readings including a close confusion and exactly one answer',()=>{for(let run=0;run<8;run++){const s=Q.create(words);assert.equal(s.questions.length,20);assert.equal(new Set(s.questions.map(q=>q.id)).size,20);Q.validate(s,words);for(const q of s.questions){const w=words.find(w=>w.id===q.id),answer=Q.normalize(w.reading);assert.equal(q.options.filter(o=>o===answer).length,1);assert.equal(new Set(q.options).size,4);const variants=Q.confusions(answer);assert.ok(q.options.some(o=>[...variants.primary,...variants.secondary].includes(o)));}}assert.notDeepEqual(Q.create(words),Q.create(words))});
+test('random quizzes have unique prompts, four distinct readings including a close confusion and exactly one answer',()=>{for(let run=0;run<8;run++){const s=Q.create(words);assert.equal(s.questions.length,20);assert.equal(new Set(s.questions.map(q=>q.id)).size,20);Q.validate(s,words);for(const q of s.questions){const w=words.find(w=>w.id===q.id),answer=Q.normalize(w.reading);assert.equal(q.options.filter(o=>o===answer).length,1);assert.equal(new Set(q.options).size,4);const variants=Q.confusions(answer);assert.ok(q.options.some(o=>[...variants.primary,...variants.secondary,...variants.longVowels,...variants.yoonRemoved,...variants.yoonAdded].includes(o)));}}assert.notDeepEqual(Q.create(words),Q.create(words))});
 test('quiz excludes ambiguous words and rejects insufficient pools / invalid saved answers',()=>{assert.equal(Q.pool([{id:'a',word:'生',reading:'せい'},{id:'b',word:'生',reading:'なま'}]).length,0);assert.throws(()=>Q.create([]));const s=Q.create(words);assert.equal(Q.select(s,2),true);assert.equal(Q.select(s,1),false);assert.equal(s.questions[0].selected,2);s.index=2;assert.throws(()=>Q.validate(s,words))});
 test('old-device merge cannot resurrect box6 after input normalization',()=>{const p=old(6),local=L.migrate({[p.word_id]:p}),remote=L.migrate({[p.word_id]:{...p,review_count:9}});const merged=S.mergeProgress(local,remote);assert.equal(merged[p.word_id].box,5);assert.equal(merged[p.word_id].review_count,9)});
 test('dictionary alternate readings never appear as incorrect choices',()=>{const alt=require('../data/alternate-readings.json');for(let run=0;run<30;run++){const quiz=Q.create(words,Math.random,alt);for(const q of quiz.questions){const answer=Q.normalize(words.find(w=>w.id===q.id).reading);for(const option of q.options)if(option!==answer)assert.ok(!(alt[q.id]||[]).map(Q.normalize).includes(option))}}});
@@ -30,4 +30,38 @@ test('every eligible vocabulary item has four unique options and a safe close tr
 test('legitimate alternate readings are excluded even when mechanically generated',()=>{
  const word={id:'test',word:'学校',reading:'がっこう'},opts=Q.options(word,['がっこう','ねこ','いぬ','とり'],()=>0.5,{test:['がこう','かっこう','がっごう']});
  assert.ok(opts.includes('がっこう'));assert.ok(!opts.includes('がこう'));assert.ok(!opts.includes('かっこう'));assert.ok(!opts.includes('がっごう'));
+});
+test('yoon removal and insertion preserve every other kana and use valid attachment points',()=>{
+ assert.deepEqual(Q.confusions('きょう').yoonRemoved,['きう']);
+ assert.deepEqual(Q.confusions('しゃしん').yoonRemoved,['ししん']);
+ assert.deepEqual(Q.confusions('りゅう').yoonRemoved,['りう']);
+ assert.ok(Q.confusions('きく').yoonAdded.includes('きゃく'));
+ assert.ok(Q.confusions('きく').yoonAdded.includes('きゅく'));
+ assert.ok(Q.confusions('きく').yoonAdded.includes('きょく'));
+ assert.deepEqual(Q.confusions('あお').yoonAdded,[]);
+ assert.deepEqual(Q.confusions('きょう').yoonAdded,[]);
+});
+test('eligible yoon variants appear when selected, while answers remain unique at all rates',()=>{
+ const alt=require('../data/alternate-readings.json'),eligible=Q.pool(words),readings=eligible.map(w=>Q.normalize(w.reading));
+ for(const w of eligible){
+  const valid=new Set([Q.normalize(w.reading),...(alt[w.id]||[]).map(Q.normalize)]),v=Q.confusions(Q.normalize(w.reading));
+  const removed=v.yoonRemoved.filter(r=>!valid.has(r)),added=v.yoonAdded.filter(r=>!valid.has(r)),expected=removed.length?removed:added;
+  for(const random of [()=>0,()=>0.5,()=>0.999]){const opts=Q.options(w,readings,random,alt);if(expected.length&&random()<0.3)assert.ok(opts.some(o=>expected.includes(o)),w.id);assert.equal(new Set(opts).size,4);assert.equal(opts.filter(o=>valid.has(o)).length,1)}
+ }
+});
+test('yoon traps never override known valid alternate readings',()=>{
+ const w={id:'test',reading:'きく'},alt={test:['きゃく','きゅく','きょく']};
+ const opts=Q.options(w,['きく','ねこ','いぬ','とり'],()=>0.5,alt);
+ assert.ok(opts.includes('きく'));assert.ok(opts.every(o=>!alt.test.includes(o)));
+});
+
+test('long-vowel traps cover ordinary kana, contracted sounds and the long mark',()=>{
+ for(const [reading,trap] of [['こうこう','ここう'],['せんせい','せんせ'],['きょう','きょ'],['おおきい','おきい'],['こーひー','こひー']])assert.ok(Q.confusions(reading).longVowels.includes(trap),reading);
+ assert.deepEqual(Q.confusions('かい').longVowels,[]);
+});
+test('long vowels are selected more often than yoon with reproducible sampling',()=>{
+ let seed=12345;const random=()=>((seed=(1664525*seed+1013904223)>>>0)/4294967296),word={id:'sample',reading:'きょう'},v=Q.confusions(word.reading);let yoon=0,long=0;
+ for(let i=0;i<2000;i++){const opts=Q.options(word,['きょう','ねこ','いぬ','とり'],random);if(opts.some(o=>v.yoonRemoved.includes(o)))yoon++;if(opts.some(o=>v.longVowels.includes(o)))long++}
+ assert.ok(yoon>500&&yoon<700,yoon);assert.ok(long>1500&&long<1700,long);
+ const opts=Q.options(word,['きょう','ねこ','いぬ','とり'],()=>0,{sample:['きょ']});assert.ok(!opts.includes('きょ'));
 });

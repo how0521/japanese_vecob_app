@@ -8,33 +8,46 @@
     const seen=new Set();return words.filter(w=>{const r=normalize(w.reading);if(!/[\u3400-\u9fff]/u.test(w.word)||! /^[ぁ-ゖー]+$/u.test(r)||readings.get(w.word).size!==1||seen.has(w.word))return false;seen.add(w.word);return true});
   }
   function confusions(reading){
-    const primary=[],secondary=[],add=(list,value)=>{if(value&&value!==reading&&!list.includes(value))list.push(value)};
+    const primary=[],secondary=[],yoonRemoved=[],yoonAdded=[],longVowels=[],add=(list,value)=>{if(value&&value!==reading&&!list.includes(value))list.push(value)};
     const groups=['かが','きぎ','くぐ','けげ','こご','さざ','しじ','すず','せぜ','そぞ','ただ','ちぢ','つづ','てで','とど','はばぱ','ひびぴ','ふぶぷ','へべぺ','ほぼぽ'];
     for(let i=0;i<reading.length;i++){
       const c=reading[i],replace=value=>reading.slice(0,i)+value+reading.slice(i+1);
       if(c==='っ')add(primary,replace(''));
+      const yoonBases='きぎしじちぢにひびぴみり';
+      if('ゃゅょ'.includes(c)&&i>0&&yoonBases.includes(reading[i-1]))add(yoonRemoved,replace(''));
+      if(yoonBases.includes(c)&&!/[ゃゅょぁぃぅぇぉ]/.test(reading[i+1]||'')){
+        for(const small of 'ゃゅょ')add(yoonAdded,replace(c+small));
+      }
       const group=groups.find(g=>g.includes(c));
       if(group)for(const other of group)if(other!==c)add(primary,replace(other));
       const small='ゃゅょぁぃぅぇぉ',large='やゆよあいうえお';
       if(small.includes(c))add(secondary,replace(large[small.indexOf(c)]));
-      // Long-vowel and one-kana differences also work for words without voicing or sokuon.
-      if(c==='ー')add(secondary,replace(''));
-      if(i>0&&('あいうえお'.includes(c))&&('あいうえお'.includes(reading[i-1])))add(secondary,replace(''));
+      // Recognize kana vowel rows, including contracted sounds: こう / せい / きょう.
+      const vowelOf=k=>['あかがさざただなはばぱまやゃらわぁ','いきぎしじちぢにひびぴみりぃ','うくぐすずつづぬふぶぷむゆゅるゔぅ','えけげせぜてでねへべぺめれぇ','おこごそぞとのどほぼぽもよょろをぉ'].findIndex(row=>row.includes(k));
+      const previous=i>0?vowelOf(reading[i-1]):-1;
+      if(c==='ー'||i>0&&previous>=0&&(c==='あいうえお'[previous]||previous===4&&c==='う'||previous===3&&c==='い'))add(longVowels,replace(''));
+
       const similar={あ:'お',い:'え',う:'お',え:'い',お:'う',な:'ま',に:'み',ぬ:'む',ね:'め',の:'も',ま:'な',み:'に',む:'ぬ',め:'ね',も:'の',や:'ゆ',ゆ:'よ',よ:'や',ら:'な',り:'に',る:'ぬ',れ:'ね',ろ:'の',わ:'や',を:'お',ん:'む',ゔ:'ぶ'};
       if(similar[c])add(secondary,replace(similar[c]));
       const row=['あいうえお','かきくけこ','がぎぐげご','さしすせそ','ざじずぜぞ','たちつてと','だぢづでど','なにぬねの','はひふへほ','ばびぶべぼ','ぱぴぷぺぽ','まみむめも','らりるれろ'].find(r=>r.includes(c));
       if(row)for(const other of row)if(other!==c)add(secondary,replace(other));
     }
-    return {primary,secondary};
+    return {primary,secondary,yoonRemoved,yoonAdded,longVowels};
   }
   function options(word,readings,random=Math.random,alternates={}){
     const answer=normalize(word.reading),valid=new Set([answer,...(alternates[word.id]||[]).map(normalize)]);
-    const {primary,secondary}=confusions(answer);
-    const close=shuffle(primary.filter(r=>!valid.has(r)),random).concat(shuffle(secondary.filter(r=>!valid.has(r)),random));
-    const distractors=[...new Set(close)].slice(0,3);
+    const {primary,secondary,yoonRemoved,yoonAdded,longVowels}=confusions(answer);
+    const removed=yoonRemoved.filter(r=>!valid.has(r)),added=yoonAdded.filter(r=>!valid.has(r));
+    // Independently reserve category slots; remaining slots keep voicing/sokuon variety.
+    const useYoon=random()<0.30,useLong=random()<0.80;
+    const yoon=useYoon?shuffle(removed.length?removed:added,random).slice(0,1):[];
+    const long=useLong?shuffle(longVowels.filter(r=>!valid.has(r)),random).slice(0,1):[];
+    const special=new Set([...yoonRemoved,...yoonAdded,...longVowels]);
+    const close=shuffle(primary.filter(r=>!valid.has(r)&&!special.has(r)),random).concat(shuffle(secondary.filter(r=>!valid.has(r)&&!special.has(r)),random));
+    const distractors=[...new Set([...long,...yoon,...close])].slice(0,3);
     if(!distractors.length)throw Error('此單字沒有可用的易混淆選項。');
     if(distractors.length<3){
-      const others=shuffle(readings.filter(r=>!valid.has(r)&&!distractors.includes(r)),random).sort((a,b)=>distance(answer,a)-distance(answer,b));
+      const others=shuffle(readings.filter(r=>!valid.has(r)&&!special.has(r)&&!distractors.includes(r)),random).sort((a,b)=>distance(answer,a)-distance(answer,b));
       distractors.push(...others.slice(0,3-distractors.length));
     }
     if(distractors.length<3)throw Error('題庫的不同讀音不足，無法提供四個選項。');

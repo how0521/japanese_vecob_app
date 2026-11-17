@@ -73,3 +73,5 @@
 ## 辭典資料
 
 其他有效讀音表取自 [JMdict / EDRDG](https://www.edrdg.org/wiki/JMdict-EDICT_Dictionary_Project.html)，採 [CC BY-SA 4.0](https://www.edrdg.org/edrdg/licence.html)；完整來源與更新方式見 `data/ATTRIBUTION.md`。可執行 `python3 scripts/audit-vocab.py /path/to/JMdict_e.gz` 重跑全表字形／讀音比對。此比對不代表每個中文語義及 JLPT 分級均獲辭典認證。
+
+選項頻率：拗音以 30% 機率預留一格，長音以 80% 機率預留一格（兩者獨立抽選，僅在存在合法干擾選項時適用，不是整份測驗的固定題數）。長音可移除長音符號或長母音假名，例如こうこう→ここう、せんせい→せんせ、きょう→きょ；拗音則優先移除ゃ／ゅ／ょ，否則在適合的假名後加入。仍排除其他正確讀音。從新測驗生效。
