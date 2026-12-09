@@ -7,7 +7,7 @@ service cloud.firestore {
         && request.resource.data.keys().hasOnly(['version', 'progress', 'updatedAt'])
         && request.resource.data.version == 1
         && request.resource.data.progress is map
-        && request.resource.data.progress.size() <= 1386
+        && request.resource.data.progress.size() <= 1686
         && request.resource.data.updatedAt == request.time;
       allow delete: if false;
     }

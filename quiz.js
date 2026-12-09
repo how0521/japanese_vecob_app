@@ -53,11 +53,12 @@
     if(distractors.length<3)throw Error('題庫的不同讀音不足，無法提供四個選項。');
     return shuffle([answer,...distractors],random);
   }
-  function create(words,random=Math.random,alternates={}){
-    const eligible=pool(words),readings=[...new Set(eligible.map(w=>normalize(w.reading)))];
+  function create(words,random=Math.random,alternates={},scope='N5N4'){
+    const allowed=scope==='N5N4'?['N5','N4']:scope==='all'?['N5','N4','N3']:[scope];
+    const eligible=pool(words).filter(w=>allowed.includes(w.level)),readings=[...new Set(eligible.map(w=>normalize(w.reading)))];
     if(readings.length<4)throw Error('題庫至少需要四種不同讀音，才能開始測驗。');
     const questions=shuffle(eligible,random).slice(0,20).map(w=>({id:w.id,options:options(w,readings,random,alternates),selected:null}));
-    return {questions,index:0};
+    return {questions,index:0,scope};
   }
   function validate(quiz,words){
     if(quiz==null)return null;

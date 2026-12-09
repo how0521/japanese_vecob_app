@@ -15304,5 +15304,6014 @@
     "example_zh": "",
     "level": "N4",
     "meaning_en": "society"
+  },
+  {
+    "id": "n3-0001",
+    "word": "愛",
+    "reading": "あい",
+    "meaning": "愛；愛情",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "love",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 296,
+      "jmdict_ids": [
+        "1150410"
+      ]
+    }
+  },
+  {
+    "id": "n3-0002",
+    "word": "あいにく",
+    "reading": "あいにく",
+    "meaning": "不巧；不湊巧",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "unfortunately",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 303,
+      "jmdict_ids": [
+        "1379210"
+      ]
+    }
+  },
+  {
+    "id": "n3-0003",
+    "word": "握手",
+    "reading": "あくしゅ",
+    "meaning": "握手",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "handshake",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 311,
+      "jmdict_ids": [
+        "1152730"
+      ]
+    }
+  },
+  {
+    "id": "n3-0004",
+    "word": "暖まる",
+    "reading": "あたたまる",
+    "meaning": "變暖；暖和起來",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to warm up",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 321,
+      "jmdict_ids": [
+        "1586430"
+      ]
+    }
+  },
+  {
+    "id": "n3-0005",
+    "word": "当たる",
+    "reading": "あたる",
+    "meaning": "碰到；擊中；猜中",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to be hit, to be successful",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 327,
+      "jmdict_ids": [
+        "1448810"
+      ]
+    }
+  },
+  {
+    "id": "n3-0006",
+    "word": "油",
+    "reading": "あぶら",
+    "meaning": "油",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "oil",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 334,
+      "jmdict_ids": [
+        "1538590"
+      ]
+    }
+  },
+  {
+    "id": "n3-0007",
+    "word": "あらゆる",
+    "reading": "あらゆる",
+    "meaning": "所有的；一切的",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "all, every",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 341,
+      "jmdict_ids": [
+        "1586780"
+      ]
+    }
+  },
+  {
+    "id": "n3-0008",
+    "word": "或る",
+    "reading": "ある",
+    "meaning": "某個；某種",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "a certain..., some...",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 349,
+      "jmdict_ids": [
+        "1586840"
+      ]
+    },
+    "word_original": "或"
+  },
+  {
+    "id": "n3-0009",
+    "word": "案外",
+    "reading": "あんがい",
+    "meaning": "出乎意料地",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "unexpectedly",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 357,
+      "jmdict_ids": [
+        "1154820"
+      ]
+    }
+  },
+  {
+    "id": "n3-0010",
+    "word": "怒り",
+    "reading": "いかり",
+    "meaning": "憤怒；怒氣",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "anger",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1216,
+      "jmdict_ids": [
+        "1445670"
+      ]
+    }
+  },
+  {
+    "id": "n3-0011",
+    "word": "いけない",
+    "reading": "いけない",
+    "meaning": "不可以；不行",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "must not do, bad, wrong",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 370,
+      "jmdict_ids": [
+        "1000730"
+      ]
+    }
+  },
+  {
+    "id": "n3-0012",
+    "word": "意地",
+    "reading": "いじ",
+    "meaning": "固執；意氣；心性",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "disposition, spirit, obstinacy, appetite",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1218,
+      "jmdict_ids": [
+        "1156720"
+      ]
+    }
+  },
+  {
+    "id": "n3-0013",
+    "word": "板",
+    "reading": "いた",
+    "meaning": "板子；木板",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "board, plank",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 381,
+      "jmdict_ids": [
+        "1481350"
+      ]
+    }
+  },
+  {
+    "id": "n3-0014",
+    "word": "偉大",
+    "reading": "いだい",
+    "meaning": "偉大的",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "greatness",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 382,
+      "jmdict_ids": [
+        "1155920"
+      ]
+    }
+  },
+  {
+    "id": "n3-0015",
+    "word": "一家",
+    "reading": "いっか",
+    "meaning": "一家人；家族",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "family, clan",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 394,
+      "jmdict_ids": [
+        "1575940"
+      ]
+    }
+  },
+  {
+    "id": "n3-0016",
+    "word": "一致",
+    "reading": "いっち",
+    "meaning": "一致；相符",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "agreement; conformity",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 400,
+      "jmdict_ids": [
+        "1164740"
+      ]
+    }
+  },
+  {
+    "id": "n3-0017",
+    "word": "従姉妹",
+    "reading": "いとこ",
+    "meaning": "表姊妹；堂姊妹",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "cousin (female)",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 408,
+      "jmdict_ids": [
+        "1335310"
+      ]
+    }
+  },
+  {
+    "id": "n3-0018",
+    "word": "違反",
+    "reading": "いはん",
+    "meaning": "違反；違規",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "violation (of law), infringement",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 412,
+      "jmdict_ids": [
+        "1158950"
+      ]
+    }
+  },
+  {
+    "id": "n3-0019",
+    "word": "依頼",
+    "reading": "いらい",
+    "meaning": "委託；請求",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "request; dependence",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 420,
+      "jmdict_ids": [
+        "1155710"
+      ]
+    }
+  },
+  {
+    "id": "n3-0020",
+    "word": "祝い",
+    "reading": "いわい",
+    "meaning": "慶祝；祝賀",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "celebration, festival",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 425,
+      "jmdict_ids": [
+        "1337370"
+      ]
+    }
+  },
+  {
+    "id": "n3-0021",
+    "word": "引用",
+    "reading": "いんよう",
+    "meaning": "引用",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "quotation, citation",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 434,
+      "jmdict_ids": [
+        "1169660"
+      ]
+    }
+  },
+  {
+    "id": "n3-0022",
+    "word": "渦",
+    "reading": "うず",
+    "meaning": "漩渦",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "swirl",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1225,
+      "jmdict_ids": [
+        "1172310"
+      ]
+    }
+  },
+  {
+    "id": "n3-0023",
+    "word": "撃つ",
+    "reading": "うつ",
+    "meaning": "射擊；攻擊",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to attack, to shoot",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 447,
+      "jmdict_ids": [
+        "1253570",
+        "1478010"
+      ]
+    }
+  },
+  {
+    "id": "n3-0024",
+    "word": "埋まる",
+    "reading": "うまる",
+    "meaning": "被埋住；填滿",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to be buried, to be filled",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1226,
+      "jmdict_ids": [
+        "1584340"
+      ]
+    }
+  },
+  {
+    "id": "n3-0025",
+    "word": "羨ましい",
+    "reading": "うらやましい",
+    "meaning": "羨慕的；令人羨慕的",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "envious, enviable",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 461,
+      "jmdict_ids": [
+        "1391940"
+      ]
+    }
+  },
+  {
+    "id": "n3-0026",
+    "word": "影響",
+    "reading": "えいきょう",
+    "meaning": "影響",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "influence, effect",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 469,
+      "jmdict_ids": [
+        "1173660"
+      ]
+    }
+  },
+  {
+    "id": "n3-0027",
+    "word": "得る",
+    "reading": "える",
+    "meaning": "獲得；得到",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to get, to gain, to win, to learn",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 477,
+      "jmdict_ids": [
+        "1588760"
+      ]
+    }
+  },
+  {
+    "id": "n3-0028",
+    "word": "尾",
+    "reading": "お",
+    "meaning": "尾巴",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "tail, ridge",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1229,
+      "jmdict_ids": [
+        "1485770"
+      ]
+    }
+  },
+  {
+    "id": "n3-0029",
+    "word": "応援",
+    "reading": "おうえん",
+    "meaning": "聲援；支持",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "aid, assistance, help",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 490,
+      "jmdict_ids": [
+        "1179840"
+      ]
+    }
+  },
+  {
+    "id": "n3-0030",
+    "word": "覆う",
+    "reading": "おおう",
+    "meaning": "覆蓋；遮住",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to cover, to hide, to conceal",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 497,
+      "jmdict_ids": [
+        "1588840"
+      ]
+    }
+  },
+  {
+    "id": "n3-0031",
+    "word": "遅れ",
+    "reading": "おくれ",
+    "meaning": "延遲；落後",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "delay, lag",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1231,
+      "jmdict_ids": [
+        "1422020"
+      ]
+    }
+  },
+  {
+    "id": "n3-0032",
+    "word": "教え",
+    "reading": "おしえ",
+    "meaning": "教導；教誨",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "teachings, doctrine",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1232,
+      "jmdict_ids": [
+        "1236890"
+      ]
+    }
+  },
+  {
+    "id": "n3-0033",
+    "word": "恐ろしい",
+    "reading": "おそろしい",
+    "meaning": "可怕的；令人恐懼的",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "terrible, dreadful",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 515,
+      "jmdict_ids": [
+        "1236690"
+      ]
+    }
+  },
+  {
+    "id": "n3-0034",
+    "word": "驚き",
+    "reading": "おどろき",
+    "meaning": "驚訝；驚奇",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "surprise, astonishment, wonder",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1233,
+      "jmdict_ids": [
+        "1238660"
+      ]
+    }
+  },
+  {
+    "id": "n3-0035",
+    "word": "思い付く",
+    "reading": "おもいつく",
+    "meaning": "想到；想出",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to think of, to hit upon",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 530,
+      "jmdict_ids": [
+        "1589330"
+      ]
+    }
+  },
+  {
+    "id": "n3-0036",
+    "word": "下す",
+    "reading": "おろす",
+    "meaning": "放下；降下",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to lower, to let go down",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 537,
+      "jmdict_ids": [
+        "1589580"
+      ]
+    }
+  },
+  {
+    "id": "n3-0037",
+    "word": "可",
+    "reading": "か",
+    "meaning": "可；合格",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "passable",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 544,
+      "jmdict_ids": [
+        "1190710"
+      ]
+    }
+  },
+  {
+    "id": "n3-0038",
+    "word": "会計",
+    "reading": "かいけい",
+    "meaning": "會計；結帳",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "account, finance",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 554,
+      "jmdict_ids": [
+        "1198430"
+      ]
+    }
+  },
+  {
+    "id": "n3-0039",
+    "word": "快適",
+    "reading": "かいてき",
+    "meaning": "舒適的；宜人的",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "pleasant, agreeable",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 562,
+      "jmdict_ids": [
+        "1200120"
+      ]
+    }
+  },
+  {
+    "id": "n3-0040",
+    "word": "反る",
+    "reading": "そる",
+    "meaning": "彎曲；翹曲",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to warp, to be warped, to curve",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 569,
+      "jmdict_ids": [
+        "1512150"
+      ]
+    },
+    "reading_original": "かえる"
+  },
+  {
+    "id": "n3-0041",
+    "word": "限る",
+    "reading": "かぎる",
+    "meaning": "限定；限於",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to restrict, to limit, to confine",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 578,
+      "jmdict_ids": [
+        "1264640"
+      ]
+    }
+  },
+  {
+    "id": "n3-0042",
+    "word": "確実",
+    "reading": "かくじつ",
+    "meaning": "確實的；可靠的",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "certainty, reliability, soundness",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 586,
+      "jmdict_ids": [
+        "1205830"
+      ]
+    }
+  },
+  {
+    "id": "n3-0043",
+    "word": "影",
+    "reading": "かげ",
+    "meaning": "影子；陰影",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "shade, shadow, other side",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 594,
+      "jmdict_ids": [
+        "1590145"
+      ]
+    }
+  },
+  {
+    "id": "n3-0044",
+    "word": "重なる",
+    "reading": "かさなる",
+    "meaning": "重疊；碰在一起",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to be piled up, lie on top of one another",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 602,
+      "jmdict_ids": [
+        "1335800"
+      ]
+    }
+  },
+  {
+    "id": "n3-0045",
+    "word": "歌手",
+    "reading": "かしゅ",
+    "meaning": "歌手",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "singer",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 609,
+      "jmdict_ids": [
+        "1193290"
+      ]
+    }
+  },
+  {
+    "id": "n3-0046",
+    "word": "片付く",
+    "reading": "かたづく",
+    "meaning": "整理好；解決（自動詞）",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to put in order, to solve",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 618,
+      "jmdict_ids": [
+        "1511770"
+      ]
+    }
+  },
+  {
+    "id": "n3-0047",
+    "word": "価値",
+    "reading": "かち",
+    "meaning": "價值",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "value, worth, merit",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 622,
+      "jmdict_ids": [
+        "1189600"
+      ]
+    }
+  },
+  {
+    "id": "n3-0048",
+    "word": "課程",
+    "reading": "かてい",
+    "meaning": "課程；學程",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "course, curriculum",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 632,
+      "jmdict_ids": [
+        "1195850"
+      ]
+    }
+  },
+  {
+    "id": "n3-0049",
+    "word": "株",
+    "reading": "かぶ",
+    "meaning": "股票；樹樁",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "stock; stump (of tree)",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 639,
+      "jmdict_ids": [
+        "1208920"
+      ]
+    }
+  },
+  {
+    "id": "n3-0050",
+    "word": "かもしれない",
+    "reading": "かもしれない",
+    "meaning": "也許；可能",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "maybe, perhaps",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 647,
+      "jmdict_ids": [
+        "1002970"
+      ]
+    }
+  },
+  {
+    "id": "n3-0051",
+    "word": "皮",
+    "reading": "かわ",
+    "meaning": "皮；皮膚",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "skin, hide, leather",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 655,
+      "jmdict_ids": [
+        "1483800"
+      ]
+    }
+  },
+  {
+    "id": "n3-0052",
+    "word": "缶",
+    "reading": "かん",
+    "meaning": "罐子",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "can, tin",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 662,
+      "jmdict_ids": [
+        "1214540"
+      ]
+    }
+  },
+  {
+    "id": "n3-0053",
+    "word": "環境",
+    "reading": "かんきょう",
+    "meaning": "環境",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "environment, circumstance",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 668,
+      "jmdict_ids": [
+        "1213280"
+      ]
+    }
+  },
+  {
+    "id": "n3-0054",
+    "word": "感心",
+    "reading": "かんしん",
+    "meaning": "佩服；欽佩",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "admiration",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 678,
+      "jmdict_ids": [
+        "1212450"
+      ]
+    }
+  },
+  {
+    "id": "n3-0055",
+    "word": "関する",
+    "reading": "かんする",
+    "meaning": "關於；涉及",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to concern, to be related",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 680,
+      "jmdict_ids": [
+        "1215790"
+      ]
+    }
+  },
+  {
+    "id": "n3-0056",
+    "word": "監督",
+    "reading": "かんとく",
+    "meaning": "監督；導演；教練",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "supervision, control, (movie) director",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 686,
+      "jmdict_ids": [
+        "1213720"
+      ]
+    }
+  },
+  {
+    "id": "n3-0057",
+    "word": "外交",
+    "reading": "がいこう",
+    "meaning": "外交",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "diplomacy",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 557,
+      "jmdict_ids": [
+        "1203540"
+      ]
+    }
+  },
+  {
+    "id": "n3-0058",
+    "word": "学習",
+    "reading": "がくしゅう",
+    "meaning": "學習",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "study, learning",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 588,
+      "jmdict_ids": [
+        "1206820"
+      ]
+    }
+  },
+  {
+    "id": "n3-0059",
+    "word": "癌",
+    "reading": "がん",
+    "meaning": "癌症",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "cancer",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1249,
+      "jmdict_ids": [
+        "1217110"
+      ]
+    }
+  },
+  {
+    "id": "n3-0060",
+    "word": "器官",
+    "reading": "きかん",
+    "meaning": "器官",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "organ (of body, instrument)",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1254,
+      "jmdict_ids": [
+        "1218910"
+      ]
+    }
+  },
+  {
+    "id": "n3-0061",
+    "word": "起源",
+    "reading": "きげん",
+    "meaning": "起源",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "origin, beginning, rise",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1256,
+      "jmdict_ids": [
+        "1591140"
+      ]
+    }
+  },
+  {
+    "id": "n3-0062",
+    "word": "傷",
+    "reading": "きず",
+    "meaning": "傷口；傷痕",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "wound, injury, hurt",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 708,
+      "jmdict_ids": [
+        "1580260"
+      ]
+    }
+  },
+  {
+    "id": "n3-0063",
+    "word": "きちんと",
+    "reading": "きちんと",
+    "meaning": "整齊地；確實地",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "precisely, accurately",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 714,
+      "jmdict_ids": [
+        "1003400"
+      ]
+    }
+  },
+  {
+    "id": "n3-0064",
+    "word": "機能",
+    "reading": "きのう",
+    "meaning": "功能",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "function, faculty",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 720,
+      "jmdict_ids": [
+        "1221130"
+      ]
+    }
+  },
+  {
+    "id": "n3-0065",
+    "word": "奇妙",
+    "reading": "きみょう",
+    "meaning": "奇妙的；奇怪的",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "strange, queer, curious",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 727,
+      "jmdict_ids": [
+        "1219490"
+      ]
+    }
+  },
+  {
+    "id": "n3-0066",
+    "word": "急激",
+    "reading": "きゅうげき",
+    "meaning": "急劇的；突然的",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "sudden, precipitous, radical",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 738,
+      "jmdict_ids": [
+        "1228680"
+      ]
+    }
+  },
+  {
+    "id": "n3-0067",
+    "word": "丘陵",
+    "reading": "きゅうりょう",
+    "meaning": "丘陵",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "hill",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1260,
+      "jmdict_ids": [
+        "1227320"
+      ]
+    }
+  },
+  {
+    "id": "n3-0068",
+    "word": "強調",
+    "reading": "きょうちょう",
+    "meaning": "強調",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "emphasis, stress, stressed point",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 751,
+      "jmdict_ids": [
+        "1236470"
+      ]
+    }
+  },
+  {
+    "id": "n3-0069",
+    "word": "強力",
+    "reading": "きょうりょく",
+    "meaning": "強大的；強而有力的",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "powerful, strong",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 756,
+      "jmdict_ids": [
+        "1236600"
+      ]
+    }
+  },
+  {
+    "id": "n3-0070",
+    "word": "切り",
+    "reading": "きり",
+    "meaning": "止境；段落",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "limits, place to leave off",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1264,
+      "jmdict_ids": [
+        "1383800"
+      ]
+    }
+  },
+  {
+    "id": "n3-0071",
+    "word": "金庫",
+    "reading": "きんこ",
+    "meaning": "保險箱；金庫",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "safe, vault",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 770,
+      "jmdict_ids": [
+        "1242850"
+      ]
+    }
+  },
+  {
+    "id": "n3-0072",
+    "word": "緊張",
+    "reading": "きんちょう",
+    "meaning": "緊張",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "tension, mental strain, nervousness",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 775,
+      "jmdict_ids": [
+        "1241880"
+      ]
+    }
+  },
+  {
+    "id": "n3-0073",
+    "word": "義務",
+    "reading": "ぎむ",
+    "meaning": "義務；責任",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "duty, obligation, responsibility",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 728,
+      "jmdict_ids": [
+        "1225900"
+      ]
+    }
+  },
+  {
+    "id": "n3-0074",
+    "word": "句",
+    "reading": "く",
+    "meaning": "句；詞句",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "phrase",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 778,
+      "jmdict_ids": [
+        "1243940"
+      ]
+    }
+  },
+  {
+    "id": "n3-0075",
+    "word": "下り",
+    "reading": "くだり",
+    "meaning": "下行；下行列車",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "down-train (going away from Tokyo)",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 787,
+      "jmdict_ids": [
+        "1184370"
+      ]
+    }
+  },
+  {
+    "id": "n3-0076",
+    "word": "汲む",
+    "reading": "くむ",
+    "meaning": "汲取；舀（水）",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to draw, to scoop, to pump",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 795,
+      "jmdict_ids": [
+        "1229610"
+      ]
+    }
+  },
+  {
+    "id": "n3-0077",
+    "word": "狂う",
+    "reading": "くるう",
+    "meaning": "發狂；失常",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to go mad, to get out of order",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 807,
+      "jmdict_ids": [
+        "1237510"
+      ]
+    }
+  },
+  {
+    "id": "n3-0078",
+    "word": "詳しい",
+    "reading": "くわしい",
+    "meaning": "詳細的；熟悉的",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "detailed; full; accurate",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 815,
+      "jmdict_ids": [
+        "1351730"
+      ]
+    }
+  },
+  {
+    "id": "n3-0079",
+    "word": "軍",
+    "reading": "ぐん",
+    "meaning": "軍隊",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "army, force, troops",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 818,
+      "jmdict_ids": [
+        "1247660"
+      ]
+    }
+  },
+  {
+    "id": "n3-0080",
+    "word": "敬意",
+    "reading": "けいい",
+    "meaning": "敬意",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "respect, honor",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 824,
+      "jmdict_ids": [
+        "1250720"
+      ]
+    }
+  },
+  {
+    "id": "n3-0081",
+    "word": "警告",
+    "reading": "けいこく",
+    "meaning": "警告",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "warning",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 828,
+      "jmdict_ids": [
+        "1252360"
+      ]
+    }
+  },
+  {
+    "id": "n3-0082",
+    "word": "経由",
+    "reading": "けいゆ",
+    "meaning": "經由；途經",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "go by the way, via",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 834,
+      "jmdict_ids": [
+        "1251670"
+      ]
+    }
+  },
+  {
+    "id": "n3-0083",
+    "word": "決行",
+    "reading": "けっこう",
+    "meaning": "決定實施；堅持執行",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "doing (with resolve), carrying out (e.g., a plan)",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1276,
+      "jmdict_ids": [
+        "1254250"
+      ]
+    }
+  },
+  {
+    "id": "n3-0084",
+    "word": "煙",
+    "reading": "けむり",
+    "meaning": "煙",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "smoke, fumes",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 850,
+      "jmdict_ids": [
+        "1177180"
+      ]
+    }
+  },
+  {
+    "id": "n3-0085",
+    "word": "健康",
+    "reading": "けんこう",
+    "meaning": "健康",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "health(y)",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 858,
+      "jmdict_ids": [
+        "1256170"
+      ]
+    }
+  },
+  {
+    "id": "n3-0086",
+    "word": "権利",
+    "reading": "けんり",
+    "meaning": "權利",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "right, privilege",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 871,
+      "jmdict_ids": [
+        "1258200"
+      ]
+    }
+  },
+  {
+    "id": "n3-0087",
+    "word": "現在",
+    "reading": "げんざい",
+    "meaning": "現在；目前",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "now (same as 今 (いま)), present, current",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 860,
+      "jmdict_ids": [
+        "1263650"
+      ]
+    }
+  },
+  {
+    "id": "n3-0088",
+    "word": "現場",
+    "reading": "げんば",
+    "meaning": "現場",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "actual spot, scene, field",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 869,
+      "jmdict_ids": [
+        "1263760"
+      ]
+    }
+  },
+  {
+    "id": "n3-0089",
+    "word": "効果",
+    "reading": "こうか",
+    "meaning": "效果",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "effect, result",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 879,
+      "jmdict_ids": [
+        "1275130"
+      ]
+    }
+  },
+  {
+    "id": "n3-0090",
+    "word": "光景",
+    "reading": "こうけい",
+    "meaning": "景象；情景",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "scene, spectacle",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 886,
+      "jmdict_ids": [
+        "1272950"
+      ]
+    }
+  },
+  {
+    "id": "n3-0091",
+    "word": "後者",
+    "reading": "こうしゃ",
+    "meaning": "後者",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "the latter",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 893,
+      "jmdict_ids": [
+        "1269720"
+      ]
+    }
+  },
+  {
+    "id": "n3-0092",
+    "word": "荒廃",
+    "reading": "こうはい",
+    "meaning": "荒廢；荒蕪",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "ruin",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1283,
+      "jmdict_ids": [
+        "1281620"
+      ]
+    }
+  },
+  {
+    "id": "n3-0093",
+    "word": "考慮",
+    "reading": "こうりょ",
+    "meaning": "考慮",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "consideration, taking into account",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 904,
+      "jmdict_ids": [
+        "1281170"
+      ]
+    }
+  },
+  {
+    "id": "n3-0094",
+    "word": "国語",
+    "reading": "こくご",
+    "meaning": "國語；本國語言",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "national language",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 917,
+      "jmdict_ids": [
+        "1286370"
+      ]
+    }
+  },
+  {
+    "id": "n3-0095",
+    "word": "胡椒",
+    "reading": "こしょう",
+    "meaning": "胡椒",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "pepper",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 924,
+      "jmdict_ids": [
+        "1267600"
+      ]
+    }
+  },
+  {
+    "id": "n3-0096",
+    "word": "国家",
+    "reading": "こっか",
+    "meaning": "國家",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "state, country, nation",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 928,
+      "jmdict_ids": [
+        "1286170"
+      ]
+    }
+  },
+  {
+    "id": "n3-0097",
+    "word": "断る",
+    "reading": "ことわる",
+    "meaning": "拒絕；事先告知",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to refuse, to decline, to dismiss",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 936,
+      "jmdict_ids": [
+        "1419570"
+      ]
+    }
+  },
+  {
+    "id": "n3-0098",
+    "word": "小屋",
+    "reading": "こや",
+    "meaning": "小屋；棚屋",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "hut, cabin, shed",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 945,
+      "jmdict_ids": [
+        "1347830"
+      ]
+    }
+  },
+  {
+    "id": "n3-0099",
+    "word": "混雑",
+    "reading": "こんざつ",
+    "meaning": "擁擠；混雜",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "confusion, congestion",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 951,
+      "jmdict_ids": [
+        "1290390"
+      ]
+    }
+  },
+  {
+    "id": "n3-0100",
+    "word": "豪華",
+    "reading": "ごうか",
+    "meaning": "豪華的",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "luxurious, gorgeous, extravagance",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 882,
+      "jmdict_ids": [
+        "1285520"
+      ]
+    }
+  },
+  {
+    "id": "n3-0101",
+    "word": "語句",
+    "reading": "ごく",
+    "meaning": "詞語；詞句",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "words, phrases",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1286,
+      "jmdict_ids": [
+        "1271060"
+      ]
+    }
+  },
+  {
+    "id": "n3-0102",
+    "word": "最中",
+    "reading": "さいちゅう",
+    "meaning": "正在……的時候；正當中",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "in the middle of",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 964,
+      "jmdict_ids": [
+        "1579210"
+      ]
+    }
+  },
+  {
+    "id": "n3-0103",
+    "word": "盛り",
+    "reading": "さかり",
+    "meaning": "最盛期；旺盛時期",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "helping, serving",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 973,
+      "jmdict_ids": [
+        "1379640"
+      ]
+    }
+  },
+  {
+    "id": "n3-0104",
+    "word": "作品",
+    "reading": "さくひん",
+    "meaning": "作品",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "work, opus, production",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 977,
+      "jmdict_ids": [
+        "1297910"
+      ]
+    }
+  },
+  {
+    "id": "n3-0105",
+    "word": "支える",
+    "reading": "ささえる",
+    "meaning": "支撐；支持",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "support, hold, sustain",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 983,
+      "jmdict_ids": [
+        "1310090"
+      ]
+    }
+  },
+  {
+    "id": "n3-0106",
+    "word": "作家",
+    "reading": "さっか",
+    "meaning": "作家",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "author, writer, novelist",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 993,
+      "jmdict_ids": [
+        "1297510"
+      ]
+    }
+  },
+  {
+    "id": "n3-0107",
+    "word": "裁く",
+    "reading": "さばく",
+    "meaning": "裁決；審判",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to judge",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 2001,
+      "jmdict_ids": [
+        "1295940"
+      ]
+    }
+  },
+  {
+    "id": "n3-0108",
+    "word": "覚める",
+    "reading": "さめる",
+    "meaning": "醒來；清醒",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to wake, to wake up",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 6,
+      "jmdict_ids": [
+        "1206070"
+      ]
+    }
+  },
+  {
+    "id": "n3-0109",
+    "word": "酸化",
+    "reading": "さんか",
+    "meaning": "氧化",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "oxidation",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 2002,
+      "jmdict_ids": [
+        "1304290"
+      ]
+    }
+  },
+  {
+    "id": "n3-0110",
+    "word": "材料",
+    "reading": "ざいりょう",
+    "meaning": "材料；食材",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "ingredients, material",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 968,
+      "jmdict_ids": [
+        "1296670"
+      ]
+    }
+  },
+  {
+    "id": "n3-0111",
+    "word": "四角",
+    "reading": "しかく",
+    "meaning": "四角形；方形",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "square",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 23,
+      "jmdict_ids": [
+        "1307090"
+      ]
+    }
+  },
+  {
+    "id": "n3-0112",
+    "word": "支給",
+    "reading": "しきゅう",
+    "meaning": "發放；支付",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "payment, allowance",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 29,
+      "jmdict_ids": [
+        "1310130"
+      ]
+    }
+  },
+  {
+    "id": "n3-0113",
+    "word": "沈む",
+    "reading": "しずむ",
+    "meaning": "下沉；消沉",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to sink; to feel depressed",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 42,
+      "jmdict_ids": [
+        "1431670"
+      ]
+    }
+  },
+  {
+    "id": "n3-0114",
+    "word": "次第",
+    "reading": "しだい",
+    "meaning": "次序；情況；一……就……",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "order; circumstances; immediate(ly)",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 46,
+      "jmdict_ids": [
+        "1316680"
+      ]
+    }
+  },
+  {
+    "id": "n3-0115",
+    "word": "支店",
+    "reading": "してん",
+    "meaning": "分店；分公司",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "branch store (office)",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 64,
+      "jmdict_ids": [
+        "1310230"
+      ]
+    }
+  },
+  {
+    "id": "n3-0116",
+    "word": "芝居",
+    "reading": "しばい",
+    "meaning": "戲劇；演戲",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "play, drama",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 70,
+      "jmdict_ids": [
+        "1321630"
+      ]
+    }
+  },
+  {
+    "id": "n3-0117",
+    "word": "姉妹",
+    "reading": "しまい",
+    "meaning": "姊妹",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "sisters",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 77,
+      "jmdict_ids": [
+        "1579490"
+      ]
+    }
+  },
+  {
+    "id": "n3-0118",
+    "word": "しゃべる",
+    "reading": "しゃべる",
+    "meaning": "聊天；說話",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to talk, to chat, to chatter (same as 話す (はなす))",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 87,
+      "jmdict_ids": [
+        "1427510"
+      ]
+    }
+  },
+  {
+    "id": "n3-0119",
+    "word": "就職",
+    "reading": "しゅうしょく",
+    "meaning": "就業；找到工作",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "finding employment",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 95,
+      "jmdict_ids": [
+        "1331670"
+      ]
+    }
+  },
+  {
+    "id": "n3-0120",
+    "word": "宿泊",
+    "reading": "しゅくはく",
+    "meaning": "住宿",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "lodging",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 109,
+      "jmdict_ids": [
+        "1337300"
+      ]
+    }
+  },
+  {
+    "id": "n3-0121",
+    "word": "出場",
+    "reading": "しゅつじょう",
+    "meaning": "出場；參賽",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "participation",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 114,
+      "jmdict_ids": [
+        "1339220"
+      ]
+    }
+  },
+  {
+    "id": "n3-0122",
+    "word": "章",
+    "reading": "しょう",
+    "meaning": "章；章節",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "chapter, section; medal",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 128,
+      "jmdict_ids": [
+        "1351270"
+      ]
+    }
+  },
+  {
+    "id": "n3-0123",
+    "word": "少々",
+    "reading": "しょうしょう",
+    "meaning": "少許；稍微",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "a little; short (time) (formal for 少し (すこし))",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 141,
+      "jmdict_ids": [
+        "1594930"
+      ]
+    }
+  },
+  {
+    "id": "n3-0124",
+    "word": "商人",
+    "reading": "しょうにん",
+    "meaning": "商人",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "trader, shopkeeper, merchant",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 149,
+      "jmdict_ids": [
+        "1580270"
+      ]
+    }
+  },
+  {
+    "id": "n3-0125",
+    "word": "消防",
+    "reading": "しょうぼう",
+    "meaning": "消防；滅火",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "fire fighting, fire department",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 156,
+      "jmdict_ids": [
+        "1350340"
+      ]
+    }
+  },
+  {
+    "id": "n3-0126",
+    "word": "食卓",
+    "reading": "しょくたく",
+    "meaning": "餐桌",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "dining table",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 163,
+      "jmdict_ids": [
+        "1358530"
+      ]
+    }
+  },
+  {
+    "id": "n3-0127",
+    "word": "書斎",
+    "reading": "しょさい",
+    "meaning": "書房",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "study, den",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 170,
+      "jmdict_ids": [
+        "1344030"
+      ]
+    }
+  },
+  {
+    "id": "n3-0128",
+    "word": "仕様",
+    "reading": "しよう",
+    "meaning": "方法；規格",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "way, method, specification",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 2019,
+      "jmdict_ids": [
+        "1305500"
+      ]
+    }
+  },
+  {
+    "id": "n3-0129",
+    "word": "進学",
+    "reading": "しんがく",
+    "meaning": "升學",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "going on to university",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 184,
+      "jmdict_ids": [
+        "1366010"
+      ]
+    }
+  },
+  {
+    "id": "n3-0130",
+    "word": "深刻",
+    "reading": "しんこく",
+    "meaning": "嚴重的；深刻的",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "serious",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 190,
+      "jmdict_ids": [
+        "1362730"
+      ]
+    }
+  },
+  {
+    "id": "n3-0131",
+    "word": "新鮮",
+    "reading": "しんせん",
+    "meaning": "新鮮的",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "fresh",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 196,
+      "jmdict_ids": [
+        "1362100"
+      ]
+    }
+  },
+  {
+    "id": "n3-0132",
+    "word": "親友",
+    "reading": "しんゆう",
+    "meaning": "摯友；好友",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "close friend, buddy",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 204,
+      "jmdict_ids": [
+        "1365410"
+      ]
+    }
+  },
+  {
+    "id": "n3-0133",
+    "word": "時期",
+    "reading": "じき",
+    "meaning": "時期",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "time, season, period",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 28,
+      "jmdict_ids": [
+        "1316040"
+      ]
+    }
+  },
+  {
+    "id": "n3-0134",
+    "word": "自殺",
+    "reading": "じさつ",
+    "meaning": "自殺",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "suicide",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 36,
+      "jmdict_ids": [
+        "1317770"
+      ]
+    }
+  },
+  {
+    "id": "n3-0135",
+    "word": "実行",
+    "reading": "じっこう",
+    "meaning": "實行；執行",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "practice, execution (e.g., program), realization",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 55,
+      "jmdict_ids": [
+        "1321040"
+      ]
+    }
+  },
+  {
+    "id": "n3-0136",
+    "word": "実力",
+    "reading": "じつりょく",
+    "meaning": "實力",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "ability; force",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 63,
+      "jmdict_ids": [
+        "1321530"
+      ]
+    }
+  },
+  {
+    "id": "n3-0137",
+    "word": "住",
+    "reading": "じゅう",
+    "meaning": "居住；住（如衣食住）",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "dwelling, living",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 2016,
+      "jmdict_ids": [
+        "1333910"
+      ]
+    }
+  },
+  {
+    "id": "n3-0138",
+    "word": "重要",
+    "reading": "じゅうよう",
+    "meaning": "重要的",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "important, essential",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 106,
+      "jmdict_ids": [
+        "1336820"
+      ]
+    }
+  },
+  {
+    "id": "n3-0139",
+    "word": "乗客",
+    "reading": "じょうきゃく",
+    "meaning": "乘客",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "passenger",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 133,
+      "jmdict_ids": [
+        "1580490"
+      ]
+    }
+  },
+  {
+    "id": "n3-0140",
+    "word": "上達",
+    "reading": "じょうたつ",
+    "meaning": "進步；技藝提升",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "improvement, advance",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 145,
+      "jmdict_ids": [
+        "1353850"
+      ]
+    }
+  },
+  {
+    "id": "n3-0141",
+    "word": "助詞",
+    "reading": "じょし",
+    "meaning": "助詞",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "(gram) particle(s), postposition",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 2026,
+      "jmdict_ids": [
+        "1344630"
+      ]
+    }
+  },
+  {
+    "id": "n3-0142",
+    "word": "人生",
+    "reading": "じんせい",
+    "meaning": "人生",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "(human) life (e.g., conception to death)",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 194,
+      "jmdict_ids": [
+        "1368370"
+      ]
+    }
+  },
+  {
+    "id": "n3-0143",
+    "word": "水洗",
+    "reading": "すいせん",
+    "meaning": "水洗；沖水",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "flushing",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 2033,
+      "jmdict_ids": [
+        "1371760"
+      ]
+    }
+  },
+  {
+    "id": "n3-0144",
+    "word": "すくなくとも",
+    "reading": "すくなくとも",
+    "meaning": "至少",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "at least",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 223,
+      "jmdict_ids": [
+        "1595610"
+      ]
+    }
+  },
+  {
+    "id": "n3-0145",
+    "word": "勧める",
+    "reading": "すすめる",
+    "meaning": "勸；推薦",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to urge (someone) to do (something), to recommend",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 231,
+      "jmdict_ids": [
+        "1595680"
+      ]
+    }
+  },
+  {
+    "id": "n3-0146",
+    "word": "墨",
+    "reading": "すみ",
+    "meaning": "墨；墨汁",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "ink",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 245,
+      "jmdict_ids": [
+        "1521510"
+      ]
+    }
+  },
+  {
+    "id": "n3-0147",
+    "word": "頭痛",
+    "reading": "ずつう",
+    "meaning": "頭痛",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "headache",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 235,
+      "jmdict_ids": [
+        "1450890"
+      ]
+    }
+  },
+  {
+    "id": "n3-0148",
+    "word": "世紀",
+    "reading": "せいき",
+    "meaning": "世紀",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "century",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 262,
+      "jmdict_ids": [
+        "1373990"
+      ]
+    }
+  },
+  {
+    "id": "n3-0149",
+    "word": "精算",
+    "reading": "せいさん",
+    "meaning": "結算；精確計算",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "exact calculation, adjustment",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 2038,
+      "jmdict_ids": [
+        "1379930"
+      ]
+    }
+  },
+  {
+    "id": "n3-0150",
+    "word": "精々",
+    "reading": "せいぜい",
+    "meaning": "至多；盡可能",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "at the most, at best",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 272,
+      "jmdict_ids": [
+        "1596050"
+      ]
+    }
+  },
+  {
+    "id": "n3-0151",
+    "word": "生年月日",
+    "reading": "せいねんがっぴ",
+    "meaning": "出生年月日",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "birth date",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 280,
+      "jmdict_ids": [
+        "1379410"
+      ]
+    }
+  },
+  {
+    "id": "n3-0152",
+    "word": "整理",
+    "reading": "せいり",
+    "meaning": "整理",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "sorting, arrangement",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 285,
+      "jmdict_ids": [
+        "1376250"
+      ]
+    }
+  },
+  {
+    "id": "n3-0153",
+    "word": "世間",
+    "reading": "せけん",
+    "meaning": "世間；社會",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "world, society",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 290,
+      "jmdict_ids": [
+        "1373970"
+      ]
+    }
+  },
+  {
+    "id": "n3-0154",
+    "word": "責める",
+    "reading": "せめる",
+    "meaning": "責備；責難",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to condemn, to blame, to criticize",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1299,
+      "jmdict_ids": [
+        "1383160"
+      ]
+    }
+  },
+  {
+    "id": "n3-0155",
+    "word": "先日",
+    "reading": "せんじつ",
+    "meaning": "前幾天",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "the other day, a few days ago",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1306,
+      "jmdict_ids": [
+        "1388300"
+      ]
+    }
+  },
+  {
+    "id": "n3-0156",
+    "word": "絶滅",
+    "reading": "ぜつめつ",
+    "meaning": "滅絕",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "destruction, extinction",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1296,
+      "jmdict_ids": [
+        "1386990"
+      ]
+    }
+  },
+  {
+    "id": "n3-0157",
+    "word": "前者",
+    "reading": "ぜんしゃ",
+    "meaning": "前者",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "the former",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1307,
+      "jmdict_ids": [
+        "1393090"
+      ]
+    }
+  },
+  {
+    "id": "n3-0158",
+    "word": "捜査",
+    "reading": "そうさ",
+    "meaning": "搜查；偵查",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "search (esp. in criminal investigations, investigation)",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 2054,
+      "jmdict_ids": [
+        "1399660"
+      ]
+    }
+  },
+  {
+    "id": "n3-0159",
+    "word": "速度",
+    "reading": "そくど",
+    "meaning": "速度",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "speed, velocity, rate",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1323,
+      "jmdict_ids": [
+        "1405050"
+      ]
+    }
+  },
+  {
+    "id": "n3-0160",
+    "word": "そっと",
+    "reading": "そっと",
+    "meaning": "輕輕地；悄悄地",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "softly, gently",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1331,
+      "jmdict_ids": [
+        "1006810",
+        "1551230"
+      ]
+    }
+  },
+  {
+    "id": "n3-0161",
+    "word": "そのまま",
+    "reading": "そのまま",
+    "meaning": "照原樣；保持不變",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "without change, as it is (e.g., now)",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1337,
+      "jmdict_ids": [
+        "1406030"
+      ]
+    }
+  },
+  {
+    "id": "n3-0162",
+    "word": "損",
+    "reading": "そん",
+    "meaning": "損失；吃虧",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "loss, disadvantage",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1347,
+      "jmdict_ids": [
+        "1406660"
+      ]
+    }
+  },
+  {
+    "id": "n3-0163",
+    "word": "増加",
+    "reading": "ぞうか",
+    "meaning": "增加",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "increase, addition",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1317,
+      "jmdict_ids": [
+        "1403160"
+      ]
+    }
+  },
+  {
+    "id": "n3-0164",
+    "word": "大会",
+    "reading": "たいかい",
+    "meaning": "大會；大型比賽",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "convention, (big) tournament, mass meeting",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1359,
+      "jmdict_ids": [
+        "1413180"
+      ]
+    }
+  },
+  {
+    "id": "n3-0165",
+    "word": "対象",
+    "reading": "たいしょう",
+    "meaning": "對象",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "target; object (of worship, study, etc.); subject (i.e., of taxation)",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1367,
+      "jmdict_ids": [
+        "1410120"
+      ]
+    }
+  },
+  {
+    "id": "n3-0166",
+    "word": "大半",
+    "reading": "たいはん",
+    "meaning": "大半；大部分",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "most of, majority, mostly",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1374,
+      "jmdict_ids": [
+        "1414790"
+      ]
+    }
+  },
+  {
+    "id": "n3-0167",
+    "word": "高める",
+    "reading": "たかめる",
+    "meaning": "提高；提升（他動詞）",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to raise, to lift, to boost",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1389,
+      "jmdict_ids": [
+        "1283240"
+      ]
+    }
+  },
+  {
+    "id": "n3-0168",
+    "word": "多少",
+    "reading": "たしょう",
+    "meaning": "多少；稍微",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "a little (same as 少し (すこし))",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1398,
+      "jmdict_ids": [
+        "1407810"
+      ]
+    }
+  },
+  {
+    "id": "n3-0169",
+    "word": "畳む",
+    "reading": "たたむ",
+    "meaning": "摺疊",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to fold (clothes)",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1408,
+      "jmdict_ids": [
+        "1356780"
+      ]
+    }
+  },
+  {
+    "id": "n3-0170",
+    "word": "達する",
+    "reading": "たっする",
+    "meaning": "達到",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to reach, to get to",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1413,
+      "jmdict_ids": [
+        "1416230"
+      ]
+    }
+  },
+  {
+    "id": "n3-0171",
+    "word": "谷",
+    "reading": "たに",
+    "meaning": "山谷",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "valley",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1418,
+      "jmdict_ids": [
+        "1581590"
+      ]
+    }
+  },
+  {
+    "id": "n3-0172",
+    "word": "旅",
+    "reading": "たび",
+    "meaning": "旅行；旅途",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "travel, trip, journey",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1424,
+      "jmdict_ids": [
+        "1553120"
+      ]
+    }
+  },
+  {
+    "id": "n3-0173",
+    "word": "試し",
+    "reading": "ためし",
+    "meaning": "嘗試；試驗",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "trial, test",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1435,
+      "jmdict_ids": [
+        "1312250"
+      ]
+    }
+  },
+  {
+    "id": "n3-0174",
+    "word": "単語",
+    "reading": "たんご",
+    "meaning": "單字；詞彙",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "word; vocabulary",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1442,
+      "jmdict_ids": [
+        "1417330"
+      ]
+    }
+  },
+  {
+    "id": "n3-0175",
+    "word": "題",
+    "reading": "だい",
+    "meaning": "題目；主題",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "title, subject, theme",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1356,
+      "jmdict_ids": [
+        "1415470"
+      ]
+    }
+  },
+  {
+    "id": "n3-0176",
+    "word": "代理",
+    "reading": "だいり",
+    "meaning": "代理",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "representation, proxy, deputy",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1383,
+      "jmdict_ids": [
+        "1412400"
+      ]
+    }
+  },
+  {
+    "id": "n3-0177",
+    "word": "段",
+    "reading": "だん",
+    "meaning": "階段；階梯；等級",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "step, stair, grade",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1440,
+      "jmdict_ids": [
+        "1633690"
+      ]
+    }
+  },
+  {
+    "id": "n3-0178",
+    "word": "地下",
+    "reading": "ちか",
+    "meaning": "地下；地下室",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "basement, underground",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1457,
+      "jmdict_ids": [
+        "1420840"
+      ]
+    }
+  },
+  {
+    "id": "n3-0179",
+    "word": "知識",
+    "reading": "ちしき",
+    "meaning": "知識",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "knowledge, information",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1465,
+      "jmdict_ids": [
+        "1420590"
+      ]
+    }
+  },
+  {
+    "id": "n3-0180",
+    "word": "茶",
+    "reading": "ちゃ",
+    "meaning": "茶",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "tea",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1470,
+      "jmdict_ids": [
+        "1422570"
+      ]
+    }
+  },
+  {
+    "id": "n3-0181",
+    "word": "駐車",
+    "reading": "ちゅうしゃ",
+    "meaning": "停車",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "parking (e.g., car)",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1479,
+      "jmdict_ids": [
+        "1426910"
+      ]
+    }
+  },
+  {
+    "id": "n3-0182",
+    "word": "調子",
+    "reading": "ちょうし",
+    "meaning": "狀況；語調；節奏",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "condition, state, tune, tone",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1486,
+      "jmdict_ids": [
+        "1429170"
+      ]
+    }
+  },
+  {
+    "id": "n3-0183",
+    "word": "著者",
+    "reading": "ちょしゃ",
+    "meaning": "作者",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "author, writer",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1491,
+      "jmdict_ids": [
+        "1427110"
+      ]
+    }
+  },
+  {
+    "id": "n3-0184",
+    "word": "通学",
+    "reading": "つうがく",
+    "meaning": "通學；往返學校",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "commuting to school",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1497,
+      "jmdict_ids": [
+        "1433090"
+      ]
+    }
+  },
+  {
+    "id": "n3-0185",
+    "word": "捕まる",
+    "reading": "つかまる",
+    "meaning": "被抓住；被逮捕",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to be arrested; to be caught",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1503,
+      "jmdict_ids": [
+        "1514110"
+      ]
+    }
+  },
+  {
+    "id": "n3-0186",
+    "word": "就く",
+    "reading": "つく",
+    "meaning": "就任；從事；就座",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to settle in (place), to take (seat position), to study (under teacher)",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1510,
+      "jmdict_ids": [
+        "1331530"
+      ]
+    }
+  },
+  {
+    "id": "n3-0187",
+    "word": "続き",
+    "reading": "つづき",
+    "meaning": "後續；繼續的部分",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "sequel, continuation",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1518,
+      "jmdict_ids": [
+        "1894690"
+      ]
+    }
+  },
+  {
+    "id": "n3-0188",
+    "word": "つまり",
+    "reading": "つまり",
+    "meaning": "也就是說；總之",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "namely; in other words; in short",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1527,
+      "jmdict_ids": [
+        "1610430"
+      ]
+    }
+  },
+  {
+    "id": "n3-0189",
+    "word": "露",
+    "reading": "つゆ",
+    "meaning": "露水",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "dew",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 2072,
+      "jmdict_ids": [
+        "1560070"
+      ]
+    }
+  },
+  {
+    "id": "n3-0190",
+    "word": "抵抗",
+    "reading": "ていこう",
+    "meaning": "抵抗",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "resistance, opposition",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1542,
+      "jmdict_ids": [
+        "1436260"
+      ]
+    }
+  },
+  {
+    "id": "n3-0191",
+    "word": "適する",
+    "reading": "てきする",
+    "meaning": "適合",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to fit, to suit",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1550,
+      "jmdict_ids": [
+        "1437340"
+      ]
+    }
+  },
+  {
+    "id": "n3-0192",
+    "word": "哲学",
+    "reading": "てつがく",
+    "meaning": "哲學",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "philosophy",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1558,
+      "jmdict_ids": [
+        "1437610"
+      ]
+    }
+  },
+  {
+    "id": "n3-0193",
+    "word": "天候",
+    "reading": "てんこう",
+    "meaning": "天候；天氣",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "weather",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1566,
+      "jmdict_ids": [
+        "1438970"
+      ]
+    }
+  },
+  {
+    "id": "n3-0194",
+    "word": "出来事",
+    "reading": "できごと",
+    "meaning": "事件；發生的事情",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "incident happening, event",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1549,
+      "jmdict_ids": [
+        "1340570"
+      ]
+    }
+  },
+  {
+    "id": "n3-0195",
+    "word": "塔",
+    "reading": "とう",
+    "meaning": "塔",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "tower, pagoda",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1573,
+      "jmdict_ids": [
+        "1446740"
+      ]
+    }
+  },
+  {
+    "id": "n3-0196",
+    "word": "到着",
+    "reading": "とうちゃく",
+    "meaning": "到達；抵達",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "arrival",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1582,
+      "jmdict_ids": [
+        "1449870"
+      ]
+    }
+  },
+  {
+    "id": "n3-0197",
+    "word": "解く",
+    "reading": "とく",
+    "meaning": "解開；解答",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to unfasten; answer, solve",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1594,
+      "jmdict_ids": [
+        "1198890"
+      ]
+    }
+  },
+  {
+    "id": "n3-0198",
+    "word": "ところが",
+    "reading": "ところが",
+    "meaning": "然而；可是",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "however, while, even if",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1607,
+      "jmdict_ids": [
+        "1008570"
+      ]
+    }
+  },
+  {
+    "id": "n3-0199",
+    "word": "年寄り",
+    "reading": "としより",
+    "meaning": "老年人",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "old people, the aged",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1613,
+      "jmdict_ids": [
+        "1598750"
+      ]
+    },
+    "word_original": "年寄"
+  },
+  {
+    "id": "n3-0200",
+    "word": "とにかく",
+    "reading": "とにかく",
+    "meaning": "總之；無論如何",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "anyhow, at any rate, anyway",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1620,
+      "jmdict_ids": [
+        "1443990"
+      ]
+    }
+  },
+  {
+    "id": "n3-0201",
+    "word": "虎",
+    "reading": "とら",
+    "meaning": "老虎",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "tiger",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1627,
+      "jmdict_ids": [
+        "1267610"
+      ]
+    }
+  },
+  {
+    "id": "n3-0202",
+    "word": "動詞",
+    "reading": "どうし",
+    "meaning": "動詞",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "verb",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1578,
+      "jmdict_ids": [
+        "1451380"
+      ]
+    }
+  },
+  {
+    "id": "n3-0203",
+    "word": "童謡",
+    "reading": "どうよう",
+    "meaning": "童謠",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "children's song, nursery rhyme",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1587,
+      "jmdict_ids": [
+        "1453990"
+      ]
+    }
+  },
+  {
+    "id": "n3-0204",
+    "word": "読書",
+    "reading": "どくしょ",
+    "meaning": "閱讀；讀書",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "reading",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1598,
+      "jmdict_ids": [
+        "1456420"
+      ]
+    }
+  },
+  {
+    "id": "n3-0205",
+    "word": "どんなに",
+    "reading": "どんなに",
+    "meaning": "多麼；無論多麼",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "how, how much",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1640,
+      "jmdict_ids": [
+        "1009340"
+      ]
+    }
+  },
+  {
+    "id": "n3-0206",
+    "word": "中身",
+    "reading": "なかみ",
+    "meaning": "內容；內部的東西",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "content(s); substance",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1649,
+      "jmdict_ids": [
+        "1599430"
+      ]
+    }
+  },
+  {
+    "id": "n3-0207",
+    "word": "流れる",
+    "reading": "ながれる",
+    "meaning": "流動；流逝",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to flow, to be washed away",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1654,
+      "jmdict_ids": [
+        "1552140"
+      ]
+    }
+  },
+  {
+    "id": "n3-0208",
+    "word": "何か",
+    "reading": "なにか",
+    "meaning": "某物；某事",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "something",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1661,
+      "jmdict_ids": [
+        "1188270"
+      ]
+    }
+  },
+  {
+    "id": "n3-0209",
+    "word": "涙",
+    "reading": "なみだ",
+    "meaning": "眼淚",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "tear",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1667,
+      "jmdict_ids": [
+        "1555930"
+      ]
+    }
+  },
+  {
+    "id": "n3-0210",
+    "word": "難",
+    "reading": "なん",
+    "meaning": "困難；缺點",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "difficulty, hardships, defect",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 2094,
+      "jmdict_ids": [
+        "1460830"
+      ]
+    }
+  },
+  {
+    "id": "n3-0211",
+    "word": "握る",
+    "reading": "にぎる",
+    "meaning": "握住；捏（壽司等）",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to grasp, to seize, to mold sushi",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1680,
+      "jmdict_ids": [
+        "1152720"
+      ]
+    }
+  },
+  {
+    "id": "n3-0212",
+    "word": "入場",
+    "reading": "にゅうじょう",
+    "meaning": "入場",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "entrance, admission, entering",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1688,
+      "jmdict_ids": [
+        "1466360"
+      ]
+    }
+  },
+  {
+    "id": "n3-0213",
+    "word": "濡らす",
+    "reading": "ぬらす",
+    "meaning": "弄濕（他動詞）",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to wet, to soak",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1695,
+      "jmdict_ids": [
+        "1467610"
+      ]
+    }
+  },
+  {
+    "id": "n3-0214",
+    "word": "年間",
+    "reading": "ねんかん",
+    "meaning": "一年間；年度",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "year",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1703,
+      "jmdict_ids": [
+        "1468380"
+      ]
+    }
+  },
+  {
+    "id": "n3-0215",
+    "word": "能",
+    "reading": "のう",
+    "meaning": "能力；能劇",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "being skilled in, nicely, properly",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1709,
+      "jmdict_ids": [
+        "1470120"
+      ]
+    }
+  },
+  {
+    "id": "n3-0216",
+    "word": "残す",
+    "reading": "のこす",
+    "meaning": "留下；剩下（他動詞）",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to leave (behind, over), to save, to reserve",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1716,
+      "jmdict_ids": [
+        "1600260"
+      ]
+    }
+  },
+  {
+    "id": "n3-0217",
+    "word": "望む",
+    "reading": "のぞむ",
+    "meaning": "希望；盼望",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to desire, to wish for; to view",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1723,
+      "jmdict_ids": [
+        "1519630"
+      ]
+    }
+  },
+  {
+    "id": "n3-0218",
+    "word": "述べる",
+    "reading": "のべる",
+    "meaning": "陳述；表達",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to state, to express, to mention",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1730,
+      "jmdict_ids": [
+        "1340820"
+      ]
+    }
+  },
+  {
+    "id": "n3-0219",
+    "word": "墓",
+    "reading": "はか",
+    "meaning": "墳墓",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "grave, tomb",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1747,
+      "jmdict_ids": [
+        "1514840"
+      ]
+    }
+  },
+  {
+    "id": "n3-0220",
+    "word": "図る",
+    "reading": "はかる",
+    "meaning": "謀求；設法",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to plot, to attempt, to devise, to design, to refer A to B",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 2103,
+      "jmdict_ids": [
+        "1600660"
+      ]
+    }
+  },
+  {
+    "id": "n3-0221",
+    "word": "始まり",
+    "reading": "はじまり",
+    "meaning": "開始；起源",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "origin, beginning",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1763,
+      "jmdict_ids": [
+        "1611200"
+      ]
+    }
+  },
+  {
+    "id": "n3-0222",
+    "word": "裸",
+    "reading": "はだか",
+    "meaning": "裸體；赤裸",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "naked, nude",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1770,
+      "jmdict_ids": [
+        "1547600"
+      ]
+    }
+  },
+  {
+    "id": "n3-0223",
+    "word": "発展",
+    "reading": "はってん",
+    "meaning": "發展",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "development, growth, progress",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1781,
+      "jmdict_ids": [
+        "1477720"
+      ]
+    }
+  },
+  {
+    "id": "n3-0224",
+    "word": "離れる",
+    "reading": "はなれる",
+    "meaning": "離開；分離（自動詞）",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "(something, someone) separates; parts from; to be apart",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1788,
+      "jmdict_ids": [
+        "1550840"
+      ]
+    }
+  },
+  {
+    "id": "n3-0225",
+    "word": "生やす",
+    "reading": "はやす",
+    "meaning": "使生長；留（鬍鬚）",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to grow, to cultivate, to wear beard",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 2104,
+      "jmdict_ids": [
+        "1378760"
+      ]
+    }
+  },
+  {
+    "id": "n3-0226",
+    "word": "判",
+    "reading": "はん",
+    "meaning": "印章；印記",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "size (of paper or books)",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 2106,
+      "jmdict_ids": [
+        "1478440"
+      ]
+    }
+  },
+  {
+    "id": "n3-0227",
+    "word": "犯人",
+    "reading": "はんにん",
+    "meaning": "犯人；罪犯",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "offender, criminal",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1807,
+      "jmdict_ids": [
+        "1481630"
+      ]
+    }
+  },
+  {
+    "id": "n3-0228",
+    "word": "場面",
+    "reading": "ばめん",
+    "meaning": "場面；情景",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "scene, setting (e.g., of novel)",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1795,
+      "jmdict_ids": [
+        "1355910"
+      ]
+    }
+  },
+  {
+    "id": "n3-0229",
+    "word": "飛行",
+    "reading": "ひこう",
+    "meaning": "飛行",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "aviation, flight",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1815,
+      "jmdict_ids": [
+        "1485450"
+      ]
+    }
+  },
+  {
+    "id": "n3-0230",
+    "word": "日付",
+    "reading": "ひづけ",
+    "meaning": "日期",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "date, dating",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1820,
+      "jmdict_ids": [
+        "1464340"
+      ]
+    }
+  },
+  {
+    "id": "n3-0231",
+    "word": "批判",
+    "reading": "ひはん",
+    "meaning": "批評",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "criticism",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1832,
+      "jmdict_ids": [
+        "1483420"
+      ]
+    }
+  },
+  {
+    "id": "n3-0232",
+    "word": "表現",
+    "reading": "ひょうげん",
+    "meaning": "表達；表現",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "expression, presentation",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1842,
+      "jmdict_ids": [
+        "1489510"
+      ]
+    }
+  },
+  {
+    "id": "n3-0233",
+    "word": "広まる",
+    "reading": "ひろまる",
+    "meaning": "傳播開來；普及（自動詞）",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to spread, to be propagated",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 2111,
+      "jmdict_ids": [
+        "1278450"
+      ]
+    }
+  },
+  {
+    "id": "n3-0234",
+    "word": "瓶",
+    "reading": "びん",
+    "meaning": "瓶子",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "bottle",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1851,
+      "jmdict_ids": [
+        "1491120"
+      ]
+    }
+  },
+  {
+    "id": "n3-0235",
+    "word": "笛",
+    "reading": "ふえ",
+    "meaning": "笛子；哨子",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "flute, whistle",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1861,
+      "jmdict_ids": [
+        "1437310"
+      ]
+    }
+  },
+  {
+    "id": "n3-0236",
+    "word": "含む",
+    "reading": "ふくむ",
+    "meaning": "包含；含有",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to contain, to include",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1867,
+      "jmdict_ids": [
+        "1216880"
+      ]
+    }
+  },
+  {
+    "id": "n3-0237",
+    "word": "不自由",
+    "reading": "ふじゆう",
+    "meaning": "不方便；不自由",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "discomfort, disability, inconvenience",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1874,
+      "jmdict_ids": [
+        "1492680"
+      ]
+    }
+  },
+  {
+    "id": "n3-0238",
+    "word": "再び",
+    "reading": "ふたたび",
+    "meaning": "再次",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "again, once more, a second time",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1882,
+      "jmdict_ids": [
+        "1292300"
+      ]
+    }
+  },
+  {
+    "id": "n3-0239",
+    "word": "不平",
+    "reading": "ふへい",
+    "meaning": "不滿；抱怨",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "complaint, discontent, dissatisfaction",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1895,
+      "jmdict_ids": [
+        "1494790"
+      ]
+    }
+  },
+  {
+    "id": "n3-0240",
+    "word": "震える",
+    "reading": "ふるえる",
+    "meaning": "發抖；震動",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to shiver, to shake, to quake",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1904,
+      "jmdict_ids": [
+        "1366310"
+      ]
+    }
+  },
+  {
+    "id": "n3-0241",
+    "word": "物質",
+    "reading": "ぶっしつ",
+    "meaning": "物質",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "material, substance",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1890,
+      "jmdict_ids": [
+        "1502560"
+      ]
+    }
+  },
+  {
+    "id": "n3-0242",
+    "word": "文",
+    "reading": "ぶん",
+    "meaning": "句子；文章",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "sentence",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1909,
+      "jmdict_ids": [
+        "1505090"
+      ]
+    }
+  },
+  {
+    "id": "n3-0243",
+    "word": "減らす",
+    "reading": "へらす",
+    "meaning": "減少（他動詞）",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to decrease, to diminish",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1918,
+      "jmdict_ids": [
+        "1263110"
+      ]
+    }
+  },
+  {
+    "id": "n3-0244",
+    "word": "法",
+    "reading": "ほう",
+    "meaning": "法律；法則；方法",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "Act (law: the X Act)",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1927,
+      "jmdict_ids": [
+        "1517150"
+      ]
+    }
+  },
+  {
+    "id": "n3-0245",
+    "word": "方法",
+    "reading": "ほうほう",
+    "meaning": "方法",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "method, means, technique",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1935,
+      "jmdict_ids": [
+        "1517090"
+      ]
+    }
+  },
+  {
+    "id": "n3-0246",
+    "word": "保障",
+    "reading": "ほしょう",
+    "meaning": "保障",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "guarantee, security, warranty",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 2117,
+      "jmdict_ids": [
+        "1603500"
+      ]
+    }
+  },
+  {
+    "id": "n3-0247",
+    "word": "骨",
+    "reading": "ほね",
+    "meaning": "骨頭",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "bone",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1950,
+      "jmdict_ids": [
+        "1288550"
+      ]
+    }
+  },
+  {
+    "id": "n3-0248",
+    "word": "本人",
+    "reading": "ほんにん",
+    "meaning": "本人",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "the person himself",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1959,
+      "jmdict_ids": [
+        "1522750"
+      ]
+    }
+  },
+  {
+    "id": "n3-0249",
+    "word": "前もって",
+    "reading": "まえもって",
+    "meaning": "事先；預先",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "in advance, beforehand, previously",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 2120,
+      "jmdict_ids": [
+        "1603820"
+      ]
+    }
+  },
+  {
+    "id": "n3-0250",
+    "word": "膜",
+    "reading": "まく",
+    "meaning": "膜；薄膜",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "membrane, film",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 2121,
+      "jmdict_ids": [
+        "1524850"
+      ]
+    }
+  },
+  {
+    "id": "n3-0251",
+    "word": "混じる",
+    "reading": "まじる",
+    "meaning": "混入；混雜（自動詞）",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to be mixed, to mingle with",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1979,
+      "jmdict_ids": [
+        "1603930"
+      ]
+    }
+  },
+  {
+    "id": "n3-0252",
+    "word": "間違い",
+    "reading": "まちがい",
+    "meaning": "錯誤",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "mistake",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1988,
+      "jmdict_ids": [
+        "1215320"
+      ]
+    }
+  },
+  {
+    "id": "n3-0253",
+    "word": "まとめる",
+    "reading": "まとめる",
+    "meaning": "整理；彙整；歸納",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to put in order, to collect, to bring to a conclusion",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1994,
+      "jmdict_ids": [
+        "1440930"
+      ]
+    }
+  },
+  {
+    "id": "n3-0254",
+    "word": "迷う",
+    "reading": "まよう",
+    "meaning": "迷路；猶豫",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to be puzzled, to be perplexed, to lose one's way",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1003,
+      "jmdict_ids": [
+        "1532710"
+      ]
+    }
+  },
+  {
+    "id": "n3-0255",
+    "word": "見送り",
+    "reading": "みおくり",
+    "meaning": "送行；暫緩",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "seeing one off",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1011,
+      "jmdict_ids": [
+        "1259820"
+      ]
+    }
+  },
+  {
+    "id": "n3-0256",
+    "word": "見舞い",
+    "reading": "みまい",
+    "meaning": "探望；慰問",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "expression of sympathy, expression of concern",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1018,
+      "jmdict_ids": [
+        "1604690"
+      ]
+    }
+  },
+  {
+    "id": "n3-0257",
+    "word": "向かい",
+    "reading": "むかい",
+    "meaning": "對面",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "facing, opposite, across",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1028,
+      "jmdict_ids": [
+        "1604750"
+      ]
+    }
+  },
+  {
+    "id": "n3-0258",
+    "word": "蒸し暑い",
+    "reading": "むしあつい",
+    "meaning": "悶熱的",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "humid, sultry",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1034,
+      "jmdict_ids": [
+        "1356870"
+      ]
+    }
+  },
+  {
+    "id": "n3-0259",
+    "word": "胸",
+    "reading": "むね",
+    "meaning": "胸部；胸懷",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "breast, chest",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1041,
+      "jmdict_ids": [
+        "1237820"
+      ]
+    }
+  },
+  {
+    "id": "n3-0260",
+    "word": "名人",
+    "reading": "めいじん",
+    "meaning": "名家；高手",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "master, expert",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1048,
+      "jmdict_ids": [
+        "1531680",
+        "5661596"
+      ]
+    }
+  },
+  {
+    "id": "n3-0261",
+    "word": "滅多に",
+    "reading": "めったに",
+    "meaning": "很少……（接否定）",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "rarely (with neg. verb), seldom",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1053,
+      "jmdict_ids": [
+        "1612000"
+      ]
+    }
+  },
+  {
+    "id": "n3-0262",
+    "word": "申し訳",
+    "reading": "もうしわけ",
+    "meaning": "辯解；說明理由",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "apology, excuse",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1062,
+      "jmdict_ids": [
+        "1363050"
+      ]
+    }
+  },
+  {
+    "id": "n3-0263",
+    "word": "文字",
+    "reading": "もじ",
+    "meaning": "文字；字母",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "letter (of alphabet), character",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1067,
+      "jmdict_ids": [
+        "1505390"
+      ]
+    }
+  },
+  {
+    "id": "n3-0264",
+    "word": "素",
+    "reading": "もと",
+    "meaning": "根源；材料；基礎",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "prime",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1077,
+      "jmdict_ids": [
+        "1260670"
+      ]
+    }
+  },
+  {
+    "id": "n3-0265",
+    "word": "物事",
+    "reading": "ものごと",
+    "meaning": "事物；各種事情",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "things, everything",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1084,
+      "jmdict_ids": [
+        "1502550"
+      ]
+    }
+  },
+  {
+    "id": "n3-0266",
+    "word": "約",
+    "reading": "やく",
+    "meaning": "大約",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "approximately, about, some",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1090,
+      "jmdict_ids": [
+        "1538100"
+      ]
+    }
+  },
+  {
+    "id": "n3-0267",
+    "word": "宿",
+    "reading": "やど",
+    "meaning": "旅館；住宿處",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "inn, lodging",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1096,
+      "jmdict_ids": [
+        "1337190"
+      ]
+    }
+  },
+  {
+    "id": "n3-0268",
+    "word": "勇気",
+    "reading": "ゆうき",
+    "meaning": "勇氣",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "courage, bravery, boldness",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1104,
+      "jmdict_ids": [
+        "1539740"
+      ]
+    }
+  },
+  {
+    "id": "n3-0269",
+    "word": "友情",
+    "reading": "ゆうじょう",
+    "meaning": "友情",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "friendship, fellowship",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1109,
+      "jmdict_ids": [
+        "1540130"
+      ]
+    }
+  },
+  {
+    "id": "n3-0270",
+    "word": "譲る",
+    "reading": "ゆずる",
+    "meaning": "讓給；轉讓",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to turn over, to assign, to hand over",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1117,
+      "jmdict_ids": [
+        "1357030"
+      ]
+    }
+  },
+  {
+    "id": "n3-0271",
+    "word": "酔う",
+    "reading": "よう",
+    "meaning": "喝醉；暈（車、船）",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to get drunk",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1123,
+      "jmdict_ids": [
+        "1372650"
+      ]
+    }
+  },
+  {
+    "id": "n3-0272",
+    "word": "様子",
+    "reading": "ようす",
+    "meaning": "樣子；情況",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "aspect, state, appearance",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1129,
+      "jmdict_ids": [
+        "1545820"
+      ]
+    }
+  },
+  {
+    "id": "n3-0273",
+    "word": "汚す",
+    "reading": "よごす",
+    "meaning": "弄髒（他動詞）",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "to pollute, to make dirty",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1137,
+      "jmdict_ids": [
+        "1178960"
+      ]
+    }
+  },
+  {
+    "id": "n3-0274",
+    "word": "夜中",
+    "reading": "よなか",
+    "meaning": "半夜；深夜",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "midnight, dead of night",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1143,
+      "jmdict_ids": [
+        "1536930"
+      ]
+    }
+  },
+  {
+    "id": "n3-0275",
+    "word": "余裕",
+    "reading": "よゆう",
+    "meaning": "餘裕；充裕",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "excess; surplus",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1150,
+      "jmdict_ids": [
+        "1544590"
+      ]
+    }
+  },
+  {
+    "id": "n3-0276",
+    "word": "利益",
+    "reading": "りえき",
+    "meaning": "利益；利潤",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "profits, gains",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1160,
+      "jmdict_ids": [
+        "1549470"
+      ]
+    }
+  },
+  {
+    "id": "n3-0277",
+    "word": "率",
+    "reading": "りつ",
+    "meaning": "比率；百分比",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "rate, ratio, percentage",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1166,
+      "jmdict_ids": [
+        "1551200"
+      ]
+    }
+  },
+  {
+    "id": "n3-0278",
+    "word": "例",
+    "reading": "れい",
+    "meaning": "例子",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "instance, example, case",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1173,
+      "jmdict_ids": [
+        "1585230"
+      ]
+    }
+  },
+  {
+    "id": "n3-0279",
+    "word": "連想",
+    "reading": "れんそう",
+    "meaning": "聯想",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "association (of ideas), suggestion",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1181,
+      "jmdict_ids": [
+        "1559600"
+      ]
+    }
+  },
+  {
+    "id": "n3-0280",
+    "word": "論文",
+    "reading": "ろんぶん",
+    "meaning": "論文",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "thesis, paper",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1188,
+      "jmdict_ids": [
+        "1561840"
+      ]
+    }
+  },
+  {
+    "id": "n3-0281",
+    "word": "枠",
+    "reading": "わく",
+    "meaning": "框架；範圍",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "frame, slide",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 2139,
+      "jmdict_ids": [
+        "1562610"
+      ]
+    }
+  },
+  {
+    "id": "n3-0282",
+    "word": "悪口",
+    "reading": "わるくち",
+    "meaning": "壞話；辱罵",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "abuse, insult",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1203,
+      "jmdict_ids": [
+        "1575730"
+      ]
+    }
+  },
+  {
+    "id": "n3-0283",
+    "word": "アップ",
+    "reading": "アップ",
+    "meaning": "上升；提高",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "up",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1210,
+      "jmdict_ids": [
+        "1016610",
+        "2838570"
+      ]
+    }
+  },
+  {
+    "id": "n3-0284",
+    "word": "エネルギー",
+    "reading": "エネルギー",
+    "meaning": "能源；能量",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "energy (GER: energie)",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 476,
+      "jmdict_ids": [
+        "1029430"
+      ]
+    }
+  },
+  {
+    "id": "n3-0285",
+    "word": "キャンプ",
+    "reading": "キャンプ",
+    "meaning": "露營",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "camp",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 732,
+      "jmdict_ids": [
+        "1042200"
+      ]
+    }
+  },
+  {
+    "id": "n3-0286",
+    "word": "ケース",
+    "reading": "ケース",
+    "meaning": "盒子；案例",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "case",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 835,
+      "jmdict_ids": [
+        "1047880",
+        "2860662"
+      ]
+    }
+  },
+  {
+    "id": "n3-0287",
+    "word": "サービス",
+    "reading": "サービス",
+    "meaning": "服務；免費招待",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "service, support system; goods or services without charge",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 959,
+      "jmdict_ids": [
+        "1055000"
+      ]
+    }
+  },
+  {
+    "id": "n3-0288",
+    "word": "スキー",
+    "reading": "スキー",
+    "meaning": "滑雪；滑雪板",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "ski",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 221,
+      "jmdict_ids": [
+        "1067770"
+      ]
+    }
+  },
+  {
+    "id": "n3-0289",
+    "word": "スピーチ",
+    "reading": "スピーチ",
+    "meaning": "演說；致詞",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "speech",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 241,
+      "jmdict_ids": [
+        "1072260"
+      ]
+    }
+  },
+  {
+    "id": "n3-0290",
+    "word": "タオル",
+    "reading": "タオル",
+    "meaning": "毛巾",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "(hand) towel",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1386,
+      "jmdict_ids": [
+        "1076170"
+      ]
+    }
+  },
+  {
+    "id": "n3-0291",
+    "word": "チーズ",
+    "reading": "チーズ",
+    "meaning": "起司",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "cheese",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1454,
+      "jmdict_ids": [
+        "1077330"
+      ]
+    }
+  },
+  {
+    "id": "n3-0292",
+    "word": "デート",
+    "reading": "デート",
+    "meaning": "約會",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "date (in the sense of 'social engagement' only)",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1547,
+      "jmdict_ids": [
+        "1081430"
+      ]
+    }
+  },
+  {
+    "id": "n3-0293",
+    "word": "トンネル",
+    "reading": "トンネル",
+    "meaning": "隧道",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "tunnel",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1641,
+      "jmdict_ids": [
+        "1087630"
+      ]
+    }
+  },
+  {
+    "id": "n3-0294",
+    "word": "ハンサム",
+    "reading": "ハンサム",
+    "meaning": "英俊的",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "handsome",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1804,
+      "jmdict_ids": [
+        "1096560"
+      ]
+    }
+  },
+  {
+    "id": "n3-0295",
+    "word": "パスポート",
+    "reading": "パスポート",
+    "meaning": "護照",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "passport",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1766,
+      "jmdict_ids": [
+        "1101510"
+      ]
+    }
+  },
+  {
+    "id": "n3-0296",
+    "word": "ブレーキ",
+    "reading": "ブレーキ",
+    "meaning": "煞車",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "a brake",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1905,
+      "jmdict_ids": [
+        "1114640"
+      ]
+    }
+  },
+  {
+    "id": "n3-0297",
+    "word": "ペンキ",
+    "reading": "ペンキ",
+    "meaning": "油漆",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "paint",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1922,
+      "jmdict_ids": [
+        "1121390"
+      ]
+    }
+  },
+  {
+    "id": "n3-0298",
+    "word": "マスコミ",
+    "reading": "マスコミ",
+    "meaning": "大眾傳播媒體",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "mass communication",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 2122,
+      "jmdict_ids": [
+        "1127900"
+      ]
+    }
+  },
+  {
+    "id": "n3-0299",
+    "word": "ミルク",
+    "reading": "ミルク",
+    "meaning": "牛奶",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "milk",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1026,
+      "jmdict_ids": [
+        "1131990"
+      ]
+    }
+  },
+  {
+    "id": "n3-0300",
+    "word": "ライター",
+    "reading": "ライター",
+    "meaning": "打火機；撰稿人",
+    "pos": "",
+    "example_jp": "",
+    "example_zh": "",
+    "level": "N3",
+    "meaning_en": "lighter; writer",
+    "source": {
+      "repository": "elzup/jlpt-word-list",
+      "revision": "13aa3c54b27115be72d8a62cd4071077c68d2171",
+      "path": "src/n3.csv",
+      "row": 1157,
+      "jmdict_ids": [
+        "1137880",
+        "2844121"
+      ]
+    }
   }
 ]
